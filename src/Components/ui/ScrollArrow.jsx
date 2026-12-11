@@ -11,6 +11,7 @@ function ScrollArrow() {
     }, [])
     return (
         <div
+            className="scroll-arrow"
             onClick={() => window.scrollTo({ top: window.innerHeight, behavior: "smooth" })}
             style={{
                 opacity: visible ? 1 : 0,
@@ -25,7 +26,7 @@ function ScrollArrow() {
                     height="10"
                     viewBox="0 0 24 16"
                     fill="none"
-                        stroke="white"
+                        stroke="currentColor"
                     strokeWidth="3"
                     style={{ animation: `bounce 2s ${delay}s infinite` }}
                     >

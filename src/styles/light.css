@@ -123,3 +123,142 @@ html[data-theme="light"] #experience::before,
 html[data-theme="light"] #contact::before { background: linear-gradient(to bottom, #f6f6f4 0%, transparent 100%) !important; }
 html[data-theme="light"] .back-to-top-btn { background: #ffffff !important; border-color: rgba(0,0,0,0.12) !important; color: #27272a !important; }
 html[data-theme="light"] .navbar-hamburger { color: #27272a; }
+
+/* ===== Light-mode audit fixes (2026-12-11): contrast pass ===== */
+
+/* Scroll arrow + cursor */
+.scroll-arrow { color: #e4e4e7; }
+html[data-theme="light"] .scroll-arrow { color: #52525b; }
+html[data-theme="light"] .cursor-dot { background-color: #171717 !important; }
+html[data-theme="light"] .cursor-ring {
+    border-color: rgba(0, 0, 0, 0.35) !important;
+    background-color: rgba(0, 0, 0, 0.03) !important;
+    backdrop-filter: none !important;
+}
+
+/* Hero role pill + tech chips */
+html[data-theme="light"] .hero-role-pill {
+    background: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.18) !important;
+    color: #3f3f46 !important;
+}
+html[data-theme="light"] #stack > span {
+    background: #ffffff !important;
+    color: #27272a !important;
+    border-color: rgba(0, 0, 0, 0.14) !important;
+}
+html[data-theme="light"] #stack > span:hover {
+    background: #fafafa !important;
+    color: #171717 !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10) !important;
+}
+
+/* Brand icons: always brand-coloured and darkened enough for white pills */
+html[data-theme="light"] #stack > span svg,
+html[data-theme="light"] .techstack-card svg,
+html[data-theme="light"] .project-tag svg,
+html[data-theme="light"] .exp-tag svg {
+    color: var(--ic, #3f3f46) !important;
+    filter: brightness(0.72) saturate(1.35);
+}
+
+/* Tech stack pills */
+html[data-theme="light"] .techstack-card {
+    background: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.14) !important;
+}
+html[data-theme="light"] .techstack-card:hover { background: #fafafa !important; }
+html[data-theme="light"] .techstack-card:hover .techstack-card-name { color: #171717 !important; }
+
+/* Project + experience tags */
+html[data-theme="light"] .project-tag,
+html[data-theme="light"] .exp-tag {
+    background: #f4f4f5 !important;
+    color: #3f3f46 !important;
+    border-color: rgba(0, 0, 0, 0.12) !important;
+}
+html[data-theme="light"] .project-card:hover .project-tag,
+html[data-theme="light"] .exp-tag:hover {
+    background: #e4e4e7 !important;
+    color: #27272a !important;
+}
+html[data-theme="light"] .project-card:hover .project-desc { color: #27272a !important; }
+
+/* Project banners: light tints instead of near-black */
+html[data-theme="light"] .thumb-fade { background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.05) 100%); }
+html[data-theme="light"] .thumb-shortify {
+    background:
+        radial-gradient(ellipse at 30% 50%, rgba(249,115,22,0.20) 0%, transparent 55%),
+        radial-gradient(ellipse at 75% 50%, rgba(249,115,22,0.10) 0%, transparent 50%),
+        #fff7ed;
+}
+html[data-theme="light"] .grid-shortify {
+    background-image:
+        linear-gradient(to right, rgba(234,88,12,0.30) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(234,88,12,0.30) 1px, transparent 1px);
+}
+html[data-theme="light"] .thumb-migrator {
+    background:
+        radial-gradient(ellipse at 50% 40%, rgba(59,130,246,0.18) 0%, transparent 60%),
+        #eff6ff;
+}
+html[data-theme="light"] .grid-migrator { background-image: radial-gradient(circle, rgba(37,99,235,0.38) 1.5px, transparent 1.5px); }
+html[data-theme="light"] .thumb-galaxy {
+    background:
+        radial-gradient(ellipse at 50% 50%, rgba(139,92,246,0.20) 0%, transparent 65%),
+        #f5f3ff;
+}
+html[data-theme="light"] .grid-galaxy {
+    background-image: repeating-conic-gradient(from 0deg at 50% 50%, rgba(124,58,237,0.28) 0deg 1.5deg, transparent 1.5deg 15deg);
+}
+html[data-theme="light"] .thumb-nivora {
+    background:
+        radial-gradient(ellipse at 50% 40%, rgba(16,185,129,0.18) 0%, transparent 60%),
+        #ecfdf5;
+}
+html[data-theme="light"] .grid-nivora {
+    background-image: repeating-linear-gradient(to right, rgba(5,150,105,0.28) 0 10px, transparent 10px 26px);
+}
+html[data-theme="light"] .project-thumb-icon svg { filter: brightness(0.85) saturate(1.2); }
+html[data-theme="light"] .project-thumb { border-bottom-color: rgba(0,0,0,0.08); }
+
+/* Contact buttons (real class is .contact-btn) */
+html[data-theme="light"] .contact-btn {
+    background: #ffffff !important;
+    border: 1px solid rgba(0, 0, 0, 0.14) !important;
+    color: #27272a !important;
+}
+html[data-theme="light"] .contact-btn:hover {
+    background: #f0f9ff !important;
+    border-color: rgba(2, 132, 199, 0.45) !important;
+    color: #171717 !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10) !important;
+}
+html[data-theme="light"] .contact-btn .contact-icon { color: #0369a1; }
+
+/* Navbar: readable active icons, strong X, soft menu separator */
+html[data-theme="light"] .navbar-link .navbar-link-icon { color: #71717a !important; }
+html[data-theme="light"] .navbar-link:hover .navbar-link-icon,
+html[data-theme="light"] .navbar-link.active .navbar-link-icon { color: #0369a1 !important; }
+html[data-theme="light"] .navbar-hamburger { color: #171717 !important; }
+html[data-theme="light"] .navbar-hamburger svg { stroke-width: 2; }
+html[data-theme="light"] .navbar-mobile { border-bottom-color: rgba(0, 0, 0, 0.08) !important; }
+
+/* Timeline dots, back-to-top, cards, blobs, small text */
+html[data-theme="light"] .exp-dot { background: #ffffff !important; border: 2px solid #a1a1aa !important; }
+html[data-theme="light"] .exp-dot--current { background: #0284c7 !important; border-color: #0284c7 !important; }
+html[data-theme="light"] .back-to-top-btn {
+    background: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.22) !important;
+    color: #171717 !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14) !important;
+}
+html[data-theme="light"] .project-card {
+    border-color: rgba(0, 0, 0, 0.12) !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08) !important;
+}
+html[data-theme="light"] .project-card:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important; }
+html[data-theme="light"] .stat { border-color: rgba(0, 0, 0, 0.12) !important; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+html[data-theme="light"] .section-bg-blob { opacity: 0.6; filter: saturate(1.4); }
+html[data-theme="light"] .section-label { color: #075985 !important; }
+html[data-theme="light"] footer { color: #3f3f46 !important; }
