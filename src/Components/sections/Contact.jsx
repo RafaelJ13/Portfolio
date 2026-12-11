@@ -53,7 +53,7 @@ function Contact() {
                     <div>
                         <p className="section-label">Contact</p>
                         <h2 className="contact-title">Let's work together.</h2>
-                        <p className="contact-sub">Open to full-time roles and freelance projects.</p>
+                        <p className="contact-sub">Feel free to reach out.</p>
                     </div>
 
                     <div className="contact-links">

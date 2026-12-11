@@ -6,9 +6,18 @@ const tagStyle = (name) => TAG_COLORS[name] ?? DEFAULT_TAG
 
 const entries = [
     {
+        period: "Aug 2026 — Present",
+        role: "Software Developer",
+        company: "Shopkit",
+        logo: "https://cdn-shopkit.com/assets/frontend/img/logo-shopkit-white.png",
+        description: "Building and maintaining a production e-commerce platform. Backend development in PHP, system integrations through webhooks, product-feed operations, and native mobile contributions for Android (Kotlin) and iOS (Swift), including pre-production testing across web and mobile.",
+        tags: ["PHP", "JavaScript", "Kotlin", "Swift", "MySQL", "Git", "CI/CD"],
+    },
+    {
         period: "Sep 2026 (Future) — Present",
         role: "BSc — Computer Engineering",
         company: "Polytechnic Institute of Castelo Branco — ESTCB",
+        logo: "https://www.ipcb.pt/media/ycijfibr/b4eu.png",
         description: "EQF Level 6 degree covering software engineering, algorithms, computer architecture, networks, and systems development.",
         tags: ["Algorithms", "OOP", "Networks", "Systems"],
     },
@@ -16,6 +25,7 @@ const entries = [
         period: "Feb 2026 — Jun 2026",
         role: "Intern — Software Developer",
         company: "Rcoders — Paga.pt",
+        logo: "https://paga.pt/assets/images/Paga_Logo.svg",
         description: "Developed and maintained Paga.pt, a digital payments platform. Built responsive frontend features, implemented backend functionality in PHP including transactional email services, and designed CI/CD pipelines with GitHub Actions to automate deployment workflows.",
         tags: ["PHP", "JavaScript", "HTML", "CSS", "MySQL", "Git", "GitHub Actions", "CI/CD"],
     },
@@ -23,6 +33,7 @@ const entries = [
         period: "2022 — 2023",
         role: "CTeSP — Information Systems Technologies and Programming",
         company: "Polytechnic Institute of Castelo Branco — ESTCB",
+        logo: "https://www.ipcb.pt/media/ycijfibr/b4eu.png",
         description: "EQF Level 5 qualification covering software engineering, OOP, relational databases, web development, and systems design.",
         tags: ["PHP", "JavaScript", "SQL", "HTML", "CSS", "OOP", "Java", "Agile", "Android SDK"],
     },
@@ -47,7 +58,7 @@ function Experience() {
                             <div className="exp-content">
                                 <span className="exp-period-mobile">{e.period}</span>
                                 <h3 className="exp-role">{e.role}</h3>
-                                <span className="exp-company">{e.company}</span>
+                                <span className="exp-company">{e.logo && <img src={e.logo} alt="" className="exp-logo" />}{e.company}</span>
                                 <p className="exp-desc">{e.description}</p>
                                 {e.tags && (
                                     <div className="exp-tags">

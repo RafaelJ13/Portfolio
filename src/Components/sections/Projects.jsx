@@ -92,27 +92,27 @@ function Projects() {
 
                     <a
                         className="project-card group/card"
-                        href="https://github.com/RafaelJ13/Portfolio"
+                        href="https://github.com/RafaelJ13/Nivora"
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label="Portfolio — Single-page portfolio built with React and Vite, featuring scroll snapping, dynamic GitHub stats, and a contact form."
+                        aria-label="Nivora — Personal finance web app built with PHP and CodeIgniter 4. Money stored as integer cents, ownership-scoped data access, and an open security and correctness audit being worked through."
                     >
                         <div className="project-thumb thumb-portfolio">
                             <div className="thumb-portfolio-grid" />
                             <div className="thumb-portfolio-fade" />
                             <span className="project-thumb-icon">
-                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.75)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <rect x="2" y="3" width="20" height="14" rx="2"/>
-                                    <line x1="8" y1="21" x2="16" y2="21"/>
-                                    <line x1="12" y1="17" x2="12" y2="21"/>
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                                    <path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/>
+                                    <path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/>
+                                    <path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/>
                                 </svg>
                             </span>
                         </div>
                         <div className="project-body">
-                            <h3 className="project-name">Portfolio</h3>
-                            <p className="project-desc">This portfolio website — a single-page app built with React and Vite, featuring scroll snapping, dynamic GitHub stats, and a contact form.</p>
+                            <h3 className="project-name">Nivora</h3>
+                            <p className="project-desc">Personal finance web app — accounts, transactions and balances with money stored as integer cents and ownership-scoped data access. Currently hardening after a full security and correctness audit.</p>
                             <div className="project-tags">
-                                {["React", "Vite", "JavaScript", "CSS"].map((t) => {
+                                {["PHP", "CodeIgniter", "MySQL"].map((t) => {
                                     const entry = ICONS[t]
                                     return (
                                         <span key={t} style={entry ? { '--ic': entry.color } : undefined} className={`project-tag inline-flex items-center gap-1.5 border transition-colors duration-200 ${tagStyle(t).tone} ${tagStyle(t).cardHoverTone}`}>

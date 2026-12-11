@@ -25,7 +25,7 @@ function About() {
                 <div className="about-grid">
                     <div className="about-text">
                         <h3 className="about-title">Full-Stack Developer</h3>
-                        <p>Junior Software Developer from Portugal with experience in full-stack web development. Recently interned at Rcoders on Paga.pt, building frontend features, PHP backend services, and CI/CD pipelines. Comfortable across the stack - from database design to deployment - with a strong focus on clean, maintainable code. Currently pursuing a BSc in Computer Engineering. Open to full-time roles or freelance projects.</p>
+                        <p>Junior Software Developer from Portugal with experience in full-stack web development and native mobile development for Android (Kotlin) and iOS (Swift). Recently interned at Rcoders on Paga.pt, building frontend features, PHP backend services, and CI/CD pipelines. Comfortable across the stack - from database design to deployment - with a strong focus on clean, maintainable code. Currently pursuing a BSc in Computer Engineering.</p>
                     </div>
 
                     <div className="about-stats">

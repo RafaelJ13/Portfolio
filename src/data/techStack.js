@@ -6,6 +6,7 @@ import {
   SiDocker, SiGit, SiGithubactions, SiAndroid,
   SiApachemaven, SiGradle, SiGithub, SiDiscorddotjs, SiVite, SiCircleci,
   SiJira, SiSqlite, SiPostman, SiSwagger, SiTailwindcss,
+  SiKotlin, SiSwift, SiJetpackcompose, SiAndroidstudio, SiXcode, SiApple, SiCodeigniter,
 } from 'react-icons/si'
 
 export const ICONS = {
@@ -27,6 +28,14 @@ export const ICONS = {
   'Git':              { Icon: SiGit,           color: '#f05032' },
   'GitHub Actions':   { Icon: SiGithubactions, color: '#2088ff' },
   'Android SDK':      { Icon: SiAndroid,       color: '#3ddc84' },
+  'Kotlin':           { Icon: SiKotlin,        color: '#7f52ff' },
+  'Swift':            { Icon: SiSwift,         color: '#f05138' },
+  'Jetpack Compose':  { Icon: SiJetpackcompose, color: '#4285f4' },
+  'Android Studio':   { Icon: SiAndroidstudio, color: '#3ddc84' },
+  'Xcode':            { Icon: SiXcode,         color: '#147efb' },
+  'iOS':              { Icon: SiApple,         color: '#ffffff' },
+  'SwiftUI':          { Icon: SiSwift,         color: '#f05138' },
+  'CodeIgniter':      { Icon: SiCodeigniter,   color: '#ef4223' },
   'Maven':            { Icon: SiApachemaven,   color: '#c71a36' },
   'GitHub API':       { Icon: SiGithub,        color: '#ffffff' },
   'Discord.js':       { Icon: SiDiscorddotjs,  color: '#5865f2' },
@@ -57,6 +66,8 @@ const techStack = [
   { name: 'Docker',         tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
   { name: 'Git',            tone: 'border-orange-300/10',  hoverTone: 'hover:border-orange-300/20 hover:bg-orange-400/10',   cardHoverTone: 'group-hover/card:border-orange-300/20 group-hover/card:bg-orange-400/10' },
   { name: 'GitHub Actions', tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
+  { name: 'Kotlin',         tone: 'border-violet-300/10',  hoverTone: 'hover:border-violet-300/20 hover:bg-violet-400/10',   cardHoverTone: 'group-hover/card:border-violet-300/20 group-hover/card:bg-violet-400/10' },
+  { name: 'Swift',          tone: 'border-orange-300/10',  hoverTone: 'hover:border-orange-300/20 hover:bg-orange-400/10',   cardHoverTone: 'group-hover/card:border-orange-300/20 group-hover/card:bg-orange-400/10' },
 ]
 
 const extraTags = [
@@ -73,6 +84,12 @@ const extraTags = [
   { name: 'SQL',             tone: 'border-indigo-300/10',  hoverTone: 'hover:border-indigo-300/20 hover:bg-indigo-400/10',   cardHoverTone: 'group-hover/card:border-indigo-300/20 group-hover/card:bg-indigo-400/10' },
   { name: 'Agile',           tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
   { name: 'Android SDK',     tone: 'border-green-300/10',   hoverTone: 'hover:border-green-300/20 hover:bg-green-400/10',     cardHoverTone: 'group-hover/card:border-green-300/20 group-hover/card:bg-green-400/10' },
+  { name: 'Jetpack Compose', tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
+  { name: 'Android Studio',  tone: 'border-green-300/10',   hoverTone: 'hover:border-green-300/20 hover:bg-green-400/10',     cardHoverTone: 'group-hover/card:border-green-300/20 group-hover/card:bg-green-400/10' },
+  { name: 'iOS',             tone: 'border-slate-300/10',   hoverTone: 'hover:border-slate-300/20 hover:bg-slate-400/10',     cardHoverTone: 'group-hover/card:border-slate-300/20 group-hover/card:bg-slate-400/10' },
+  { name: 'SwiftUI',         tone: 'border-orange-300/10',  hoverTone: 'hover:border-orange-300/20 hover:bg-orange-400/10',   cardHoverTone: 'group-hover/card:border-orange-300/20 group-hover/card:bg-orange-400/10' },
+  { name: 'Xcode',           tone: 'border-sky-300/10',     hoverTone: 'hover:border-sky-300/20 hover:bg-sky-400/10',         cardHoverTone: 'group-hover/card:border-sky-300/20 group-hover/card:bg-sky-400/10' },
+  { name: 'CodeIgniter',     tone: 'border-red-300/10',     hoverTone: 'hover:border-red-300/20 hover:bg-red-400/10',         cardHoverTone: 'group-hover/card:border-red-300/20 group-hover/card:bg-red-400/10' },
   { name: 'OOP',             tone: 'border-violet-300/10',  hoverTone: 'hover:border-violet-300/20 hover:bg-violet-400/10',   cardHoverTone: 'group-hover/card:border-violet-300/20 group-hover/card:bg-violet-400/10' },
   { name: 'Algorithms',      tone: 'border-amber-300/10',   hoverTone: 'hover:border-amber-300/20 hover:bg-amber-400/10',     cardHoverTone: 'group-hover/card:border-amber-300/20 group-hover/card:bg-amber-400/10' },
   { name: 'Networks',        tone: 'border-sky-300/10',     hoverTone: 'hover:border-sky-300/20 hover:bg-sky-400/10',         cardHoverTone: 'group-hover/card:border-sky-300/20 group-hover/card:bg-sky-400/10' },

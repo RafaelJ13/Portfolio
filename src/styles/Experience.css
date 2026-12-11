@@ -182,6 +182,16 @@
 .exp-company {
     font-size: 13.5px;
     color: #5b8fa8;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.exp-logo {
+    height: 18px;
+    width: auto;
+    max-width: 90px;
+    object-fit: contain;
 }
 
 .exp-desc {
