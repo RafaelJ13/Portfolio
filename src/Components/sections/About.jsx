@@ -12,7 +12,7 @@ function About() {
 
 
     return (
-        <section id="about" aria-label="About Rafael Januário" className="min-h-screen flex flex-col justify-center pt-20 pb-10 md:py-0">
+        <section id="about" aria-label={t.aria.about} className="min-h-screen flex flex-col justify-center pt-20 pb-10 md:py-0">
             <div className="section-bg-blob about-blob-teal" />
             <div className="section-bg-blob about-blob-indigo" />
             <div className="max-w-4xl w-full mx-auto px-6 md:px-10 relative" style={{ zIndex: 3 }}>

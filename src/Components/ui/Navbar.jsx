@@ -68,11 +68,12 @@ function Navbar() {
             window.scrollTo({ top: el.offsetTop, behavior: 'smooth' })
         }
         setMenuOpen(false)
+        window.history.pushState(null, '', id === 'hero' ? window.location.pathname : `#${id}`)
     }
 
     return (
         <nav className={`navbar ${visible ? 'navbar-visible' : ''}`}>
-            <span className="navbar-logo">Rafael J.</span>
+            <button className="navbar-logo" onClick={() => scrollTo('hero')} aria-label={t.aria.hero}>Rafael J.</button>
 
             <div className="navbar-links">
                 {navLinks.map(l => (
@@ -89,10 +90,10 @@ function Navbar() {
             </div>
 
             <div className="navbar-controls">
-                <button className="navbar-toggle" onClick={() => setLang(lang === 'en' ? 'pt' : 'en')} aria-label="Toggle language">
+                <button className="navbar-toggle" onClick={() => setLang(lang === 'en' ? 'pt' : 'en')} aria-label={t.aria.toggleLang}>
                     {lang === 'en' ? 'PT' : 'EN'}
                 </button>
-                <button className="navbar-toggle" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} aria-label="Toggle light mode">
+                <button className="navbar-toggle" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} aria-label={t.aria.toggleTheme} aria-pressed={theme === 'light'}>
                     {theme === 'dark' ? (
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
                     ) : (
@@ -101,7 +102,7 @@ function Navbar() {
                 </button>
             </div>
 
-            <button className="navbar-hamburger" onClick={() => setMenuOpen(o => !o)}>
+            <button className="navbar-hamburger" onClick={() => setMenuOpen(o => !o)} aria-label={menuOpen ? t.aria.closeMenu : t.aria.menu} aria-expanded={menuOpen}>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round">
                     {menuOpen
                         ? <><path d="M6 6l12 12"/><path d="M18 6L6 18"/></>

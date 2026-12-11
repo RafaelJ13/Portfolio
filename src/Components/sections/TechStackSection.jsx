@@ -35,7 +35,7 @@ const categories = [
 function TechStackSection() {
     const { t } = usePreferences()
     return (
-        <section id="techstack" aria-label="Tech Stack of Rafael Januário" className="min-h-screen flex flex-col items-center justify-center py-20 md:py-24">
+        <section id="techstack" aria-label={t.aria.stack} className="min-h-screen flex flex-col items-center justify-center py-20 md:py-24">
             <div className="section-bg-blob techstack-blob-violet" />
             <div className="section-bg-blob techstack-blob-cyan" />
             <div className="max-w-4xl w-full mx-auto px-6 md:px-10 relative" style={{ zIndex: 3 }}>
@@ -60,7 +60,7 @@ function TechStackSection() {
                                                     className="text-neutral-500 group-hover:[color:var(--ic)] transition-colors duration-200 flex-shrink-0"
                                                 />
                                             )}
-                                            <span className="techstack-card-name">{name}</span>
+                                            <span className="techstack-card-name">{t.tagNames?.[name] ?? name}</span>
                                         </span>
                                     )
                                 })}

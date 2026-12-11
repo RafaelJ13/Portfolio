@@ -44,7 +44,7 @@ const entries = [
 function Experience() {
     const { t } = usePreferences()
     return (
-        <section id="experience" aria-label="Experience and Education of Rafael Januário" className="min-h-screen flex flex-col justify-center pt-20 pb-12 md:pt-28 md:pb-16">
+        <section id="experience" aria-label={t.aria.experience} className="min-h-screen flex flex-col justify-center pt-20 pb-12 md:pt-28 md:pb-16">
             <div className="section-bg-blob exp-blob-blue" />
             <div className="section-bg-blob exp-blob-amber" />
             <div className="max-w-4xl w-full mx-auto px-6 md:px-10 relative" style={{ zIndex: 3 }}>
@@ -61,16 +61,16 @@ function Experience() {
                             <div className="exp-content">
                                 <span className="exp-period-mobile">{e.period.replace("Present", t.present).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, (m) => t.months[m] ?? m)}</span>
                                 <h3 className="exp-role">{t.exp[e.roleKey]}</h3>
-                                <span className="exp-company">{e.logo && <img src={e.logo} alt="" width="20" height="20" loading="lazy" className={`exp-logo${e.logoSmall ? " exp-logo--small" : ""}`} />}{e.company}</span>
+                                <span className="exp-company">{e.logo && <img src={e.logo} alt="" width="20" height="20" loading="lazy" className={`exp-logo${e.logoSmall ? " exp-logo--small" : ""}`} />}{t.companies?.[e.company] ?? e.company}</span>
                                 <p className="exp-desc">{t.exp[e.descKey]}</p>
                                 {e.tags && (
                                     <div className="exp-tags">
-                                        {e.tags.map((t) => {
-                                            const entry = ICONS[t]
+                                        {e.tags.map((tag) => {
+                                            const entry = ICONS[tag]
                                             return (
-                                                <span key={t} style={entry ? { '--ic': entry.color } : undefined} className={`group exp-tag inline-flex items-center gap-1.5 border transition-colors duration-200 ${tagStyle(t).tone} ${tagStyle(t).hoverTone}`}>
+                                                <span key={tag} style={entry ? { '--ic': entry.color } : undefined} className={`group exp-tag inline-flex items-center gap-1.5 border transition-colors duration-200 ${tagStyle(tag).tone} ${tagStyle(tag).hoverTone}`}>
                                                     {entry && <entry.Icon size={12} className="text-neutral-400 group-hover:[color:var(--ic)] transition-colors duration-200" />}
-                                                    {t}
+                                                    {t.tagNames?.[tag] ?? tag}
                                                 </span>
                                             )
                                         })}

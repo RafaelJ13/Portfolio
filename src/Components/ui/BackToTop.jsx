@@ -1,8 +1,10 @@
 import { useState, useEffect } from 'react'
+import { usePreferences } from '../../preferences.jsx'
 
 const SNAP_EASING = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
 
 function BackToTop() {
+    const { t } = usePreferences()
     const [visible, setVisible] = useState(false)
 
     useEffect(() => {
@@ -10,6 +12,7 @@ function BackToTop() {
             const about = document.getElementById('about')
             setVisible(!!about && window.scrollY >= about.offsetTop - 10)
         }
+        onScroll()
         window.addEventListener('scroll', onScroll, { passive: true })
         return () => window.removeEventListener('scroll', onScroll)
     }, [])
@@ -25,7 +28,7 @@ function BackToTop() {
     return (
         <button className="back-to-top-btn"
             onClick={handleClick}
-            aria-label="Back to top"
+            aria-label={t.aria.backTop}
             style={{
                 position: 'fixed',
                 bottom: '4.5rem',

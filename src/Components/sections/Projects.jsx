@@ -53,7 +53,7 @@ const projects = [
 function Projects() {
     const { t } = usePreferences()
     return (
-        <section id="projects" aria-label="Projects by Rafael Januário" className="min-h-screen flex flex-col justify-center pt-16">
+        <section id="projects" aria-label={t.aria.projects} className="min-h-screen flex flex-col justify-center pt-16">
             <div className="section-bg-blob projects-blob-orange" />
             <div className="section-bg-blob projects-blob-blue" />
             <div className="section-bg-blob projects-blob-purple" />
@@ -67,7 +67,7 @@ function Projects() {
                             href={p.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label={`${p.name} — ${t.projectDesc[p.descKey]}`}
+                            aria-label={p.name}
                         >
                             <div className={`project-thumb ${p.thumb}`}>
                                 <div className={`thumb-grid ${p.gridClass}`} />
@@ -78,12 +78,12 @@ function Projects() {
                                 <h3 className="project-name">{p.name}</h3>
                                 <p className="project-desc">{t.projectDesc[p.descKey]}</p>
                                 <div className="project-tags">
-                                    {p.tags.map((t) => {
-                                        const entry = ICONS[t]
+                                    {p.tags.map((tag) => {
+                                        const entry = ICONS[tag]
                                         return (
-                                            <span key={t} style={entry ? { '--ic': entry.color } : undefined} className={`project-tag inline-flex items-center gap-1.5 border transition-colors duration-200 ${tagStyle(t).tone} ${tagStyle(t).cardHoverTone}`}>
+                                            <span key={tag} style={entry ? { '--ic': entry.color } : undefined} className={`project-tag inline-flex items-center gap-1.5 border transition-colors duration-200 ${tagStyle(tag).tone} ${tagStyle(tag).cardHoverTone}`}>
                                                 {entry && <entry.Icon size={12} className="text-neutral-400 group-hover/card:[color:var(--ic)] transition-colors duration-200" />}
-                                                {t}
+                                                {t.tagNames?.[tag] ?? tag}
                                             </span>
                                         )
                                     })}
@@ -97,7 +97,7 @@ function Projects() {
                         href="https://github.com/RafaelJ13/Nivora"
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label="Nivora — Personal finance web app built with PHP and CodeIgniter 4. Money stored as integer cents, ownership-scoped data access, and an open security and correctness audit being worked through."
+                        aria-label="Nivora"
                     >
                         <div className="project-thumb thumb-nivora">
                             <div className="thumb-grid grid-nivora" />
@@ -114,12 +114,12 @@ function Projects() {
                             <h3 className="project-name">Nivora</h3>
                             <p className="project-desc">{t.projectDesc.nivora}</p>
                             <div className="project-tags">
-                                {["PHP", "CodeIgniter", "MySQL"].map((t) => {
-                                    const entry = ICONS[t]
+                                {["PHP", "CodeIgniter", "MySQL"].map((tag) => {
+                                    const entry = ICONS[tag]
                                     return (
-                                        <span key={t} style={entry ? { '--ic': entry.color } : undefined} className={`project-tag inline-flex items-center gap-1.5 border transition-colors duration-200 ${tagStyle(t).tone} ${tagStyle(t).cardHoverTone}`}>
+                                        <span key={tag} style={entry ? { '--ic': entry.color } : undefined} className={`project-tag inline-flex items-center gap-1.5 border transition-colors duration-200 ${tagStyle(tag).tone} ${tagStyle(tag).cardHoverTone}`}>
                                             {entry && <entry.Icon size={12} className="text-neutral-400 group-hover/card:[color:var(--ic)] transition-colors duration-200" />}
-                                            {t}
+                                            {t.tagNames?.[tag] ?? tag}
                                         </span>
                                     )
                                 })}

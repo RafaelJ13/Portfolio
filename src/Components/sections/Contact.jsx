@@ -19,8 +19,8 @@ function Contact() {
             )
         },
         {
-            label: "Rafaelj13",
-            href: "https://github.com/Rafaelj13",
+            label: "RafaelJ13",
+            href: "https://github.com/RafaelJ13",
             iconColor: '#e2e8f0',
             tone: 'border-neutral-300/10',
             hoverTone: 'hover:border-neutral-300/25 hover:bg-neutral-400/[0.07]',
@@ -47,7 +47,7 @@ function Contact() {
     ];
 
     return (
-        <section id="contact" aria-label="Contact Rafael Januário" className="min-h-screen flex flex-col justify-center relative overflow-hidden">
+        <section id="contact" aria-label={t.aria.contact} className="min-h-screen flex flex-col justify-center relative overflow-hidden">
             <div className="section-bg-blob contact-blob-emerald" />
             <div className="section-bg-blob contact-blob-indigo" />
             <div className="max-w-4xl w-full mx-auto px-10 flex-1 flex flex-col justify-center relative" style={{ zIndex: 3 }}>
