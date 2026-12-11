@@ -30,6 +30,8 @@
 .navbar-links {
     display: flex;
     gap: 2rem;
+    margin-left: auto;
+    margin-right: 2rem;
 }
 
 .navbar-links .navbar-link {
