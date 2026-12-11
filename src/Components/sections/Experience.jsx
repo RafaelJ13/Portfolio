@@ -32,7 +32,7 @@ const entries = [
         tags: ["PHP", "JavaScript", "HTML", "CSS", "MySQL", "Git", "GitHub Actions", "CI/CD"],
     },
     {
-        period: "2022 — 2023",
+        period: "2024 — 2026",
         roleKey: "ctespRole",
         company: "Polytechnic Institute of Castelo Branco — ESTCB",
         logo: "https://www.ipcb.pt/apple-touch-icon.png",

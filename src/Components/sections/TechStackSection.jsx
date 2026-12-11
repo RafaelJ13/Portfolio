@@ -16,19 +16,19 @@ const categories = [
     },
     {
         key: 'mobile',
-        techs: ['Android SDK', 'Android Studio', 'iOS', 'SwiftUI', 'Xcode'],
+        techs: ['Android Studio', 'SwiftUI', 'Xcode'],
     },
     {
         key: 'databases',
-        techs: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQL Server', 'SQL'],
+        techs: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQL Server'],
     },
     {
         key: 'tools',
-        techs: ['Docker', 'Git', 'GitHub Actions', 'Maven', 'Gradle', 'Composer', 'Vite', 'CI/CD', 'Swagger', 'GitHub API', 'Webhooks', 'AWS', 'Linux', 'IntelliJ IDEA', 'VS Code'],
+        techs: ['Docker', 'Git', 'GitHub Actions', 'Maven', 'Composer', 'CI/CD', 'Webhooks', 'AWS', 'Linux', 'IntelliJ IDEA', 'VS Code'],
     },
     {
         key: 'concepts',
-        techs: ['OOP', 'Design Patterns', 'REST API', 'Algorithms', 'Agile', 'Networks', 'Systems'],
+        techs: ['OOP', 'Design Patterns', 'REST API', 'Algorithms'],
     },
 ]
 
