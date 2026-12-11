@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
-import roles from '../../data/roles';
+import { usePreferences } from '../../preferences.jsx';
 import TechStack from '../ui/TechStack';
 import ScrollArrow from '../ui/ScrollArrow';
 
 function HeroSection() {
+  const { t } = usePreferences();
+  const roles = t.roles;
   const [index, setIndex] = useState(0);
   const [isSliding, setIsSliding] = useState(false);
   const [isResetting, setIsResetting] = useState(false);
@@ -63,7 +65,7 @@ function HeroSection() {
           </h1>
 
           <p className='mt-4 max-w-xl text-sm leading-6 text-neutral-300 sm:text-base md:text-lg'>
-            Junior software developer in Castelo Branco. I work on a production e-commerce platform in <span className='font-semibold text-white'>PHP</span>, build backends with <span className='font-semibold text-white'>Java/Spring Boot</span> and <span className='font-semibold text-white'>TypeScript</span>, and ship native apps in <span className='font-semibold text-white'>Kotlin</span> and <span className='font-semibold text-white'>Swift</span>.
+            {t.heroSubtitle.a}<span className='font-semibold text-white'>PHP</span>{t.heroSubtitle.b}<span className='font-semibold text-white'>Java/Spring Boot</span>{t.heroSubtitle.c}<span className='font-semibold text-white'>TypeScript</span>{t.heroSubtitle.d}<span className='font-semibold text-white'>Kotlin</span>{t.heroSubtitle.e}<span className='font-semibold text-white'>Swift</span>{t.heroSubtitle.f}
           </p>
 
           <TechStack />

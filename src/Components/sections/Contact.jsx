@@ -1,7 +1,9 @@
 import '../../styles/Contact.css'
 import SiteFooter from '../ui/SiteFooter'
+import { usePreferences } from '../../preferences.jsx'
 
 function Contact() {
+    const { t } = usePreferences()
     const links = [
         {
             label: "rafaeljanuario032@gmail.com",
@@ -51,9 +53,9 @@ function Contact() {
             <div className="max-w-4xl w-full mx-auto px-10 flex-1 flex flex-col justify-center relative" style={{ zIndex: 3 }}>
                 <div className="contact-grid">
                     <div>
-                        <p className="section-label">Contact</p>
-                        <h2 className="contact-title">Let's work together.</h2>
-                        <p className="contact-sub">Feel free to reach out.</p>
+                        <p className="section-label">{t.contactLabel}</p>
+                        <h2 className="contact-title">{t.contactTitle}</h2>
+                        <p className="contact-sub">{t.contactText}</p>
                     </div>
 
                     <div className="contact-links">

@@ -1,3 +1,4 @@
+import { usePreferences } from '../../preferences.jsx'
 import '../../styles/Projects.css'
 import { TAG_COLORS, ICONS } from '../../data/techStack'
 
@@ -7,7 +8,7 @@ const tagStyle = (name) => TAG_COLORS[name] ?? DEFAULT_TAG
 const projects = [
     {
         name: "Shortify",
-        description: "Spring Boot REST API that creates and resolves short links over a relational database. Built to practise layered architecture, validation and error handling in Java.",
+        descKey: "shortify",
         tags: ["Java", "Spring Boot", "REST API", "Maven"],
         url: "https://github.com/RafaelJ13/Shortify",
         thumb: "thumb-shortify",
@@ -21,7 +22,7 @@ const projects = [
     },
     {
         name: "GitHub Migrator",
-        description: "Java CLI that migrates repositories between GitHub accounts through the GitHub API: clone, recreate and push, for public and private repos. Written when I needed to move my own projects without doing it by hand.",
+        descKey: "migrator",
         tags: ["Java", "Maven", "GitHub API"],
         url: "https://github.com/RafaelJ13/github-migrator",
         thumb: "thumb-migrator",
@@ -36,7 +37,7 @@ const projects = [
     },
     {
         name: "Pro Galaxy Bot",
-        description: "Discord support-ticket bot used by a community of about 500 members in 2020-2021, my first product with real users. Private text/voice ticket channels, admin close-and-cleanup flow, state in MongoDB.",
+        descKey: "galaxy",
         tags: ["Node.js", "Discord.js", "MongoDB"],
         url: "https://github.com/RafaelJ13/pro-galaxy-bot",
         thumb: "thumb-galaxy",
@@ -50,13 +51,14 @@ const projects = [
 ]
 
 function Projects() {
+    const { t } = usePreferences()
     return (
         <section id="projects" aria-label="Projects by Rafael Januário" className="min-h-screen flex flex-col justify-center pt-16">
             <div className="section-bg-blob projects-blob-orange" />
             <div className="section-bg-blob projects-blob-blue" />
             <div className="section-bg-blob projects-blob-purple" />
             <div className="max-w-4xl w-full mx-auto px-10 -py-3 relative" style={{ zIndex: 3 }}>
-                <h2 className="section-label mb-2 mt-4">Projects</h2>
+                <h2 className="section-label mb-2 mt-4">{t.projectsLabel}</h2>
                 <div className="projects-grid">
                     {projects.map((p, i) => (
                         <a
@@ -65,7 +67,7 @@ function Projects() {
                             href={p.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label={`${p.name} — ${p.description}`}
+                            aria-label={`${p.name} — ${t.projectDesc[p.descKey]}`}
                         >
                             <div className={`project-thumb ${p.thumb}`}>
                                 <div className={`thumb-grid ${p.gridClass}`} />
@@ -74,7 +76,7 @@ function Projects() {
                             </div>
                             <div className="project-body">
                                 <h3 className="project-name">{p.name}</h3>
-                                <p className="project-desc">{p.description}</p>
+                                <p className="project-desc">{t.projectDesc[p.descKey]}</p>
                                 <div className="project-tags">
                                     {p.tags.map((t) => {
                                         const entry = ICONS[t]
@@ -110,7 +112,7 @@ function Projects() {
                         </div>
                         <div className="project-body">
                             <h3 className="project-name">Nivora</h3>
-                            <p className="project-desc">Personal finance app where money is stored as integer cents (never floats) and every query is scoped to the owner. A full audit found balance-calculation and mass-assignment issues; I am fixing them one by one as a study project.</p>
+                            <p className="project-desc">{t.projectDesc.nivora}</p>
                             <div className="project-tags">
                                 {["PHP", "CodeIgniter", "MySQL"].map((t) => {
                                     const entry = ICONS[t]
