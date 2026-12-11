@@ -67,7 +67,7 @@ export const translations = {
     },
     aboutLabel: 'Sobre',
     aboutTitle: 'Programador de Software Júnior',
-    aboutText: 'Comecei a programar em 2020, quando um bot de suporte para Discord que construí acabou a servir uma comunidade de cerca de 500 pessoas. Desde então concluí um CTeSP em sistemas de informação no IPCB, estagiei na Rcoders a construir o Paga.pt (funcionalidades frontend, serviços PHP e pipelines GitHub Actions) e trabalho agora como junior developer na Shopkit, uma plataforma SaaS portuguesa de e-commerce usada por milhares de lojas online: backends PHP, integrações por webhooks, feeds de produtos e as apps mobile dos lojistas. Em paralelo, estou a concluir a licenciatura em Engenharia Informática na ESTCB.',
+    aboutText: 'Comecei a programar em 2020, quando um bot de suporte para Discord que construí acabou a servir uma comunidade de cerca de 500 pessoas. Desde então concluí um CTeSP em sistemas de informação no IPCB, estagiei na Rcoders a construir o Paga.pt (funcionalidades frontend, serviços PHP e pipelines GitHub Actions) e trabalho agora como programador júnior na Shopkit, uma plataforma SaaS portuguesa de e-commerce usada por milhares de lojas online: backends PHP, integrações por webhooks, feeds de produtos e as apps mobile dos lojistas. Em paralelo, estou a concluir a licenciatura em Engenharia Informática na ESTCB.',
     stats: ['A programar desde', 'Membros da comunidade servidos', 'Plataformas nativas em produção', 'Baseado em Portugal'],
     stackLabel: 'Stack Técnica',
     categories: { languages: 'Linguagens', frameworks: 'Frameworks e Bibliotecas', mobile: 'Mobile', databases: 'Bases de Dados', tools: 'Ferramentas e DevOps', concepts: 'Conceitos e Práticas' },
@@ -120,6 +120,7 @@ export function PreferencesProvider({ children }) {
 
   useEffect(() => {
     document.documentElement.lang = lang === 'pt' ? 'pt' : 'en'
+    document.title = lang === 'pt' ? 'Rafael Januário — Programador de Software Júnior' : 'Rafael Januário — Junior Software Developer'
     localStorage.setItem('site-lang', lang)
   }, [lang])
 
