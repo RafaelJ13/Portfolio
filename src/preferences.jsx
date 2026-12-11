@@ -49,6 +49,14 @@ export const translations = {
     formEmail: 'Your email',
     formMessage: 'Your message',
     formSend: 'Send message',
+    formSending: 'Sending…',
+    formSent: 'Message sent — thanks! I reply by email.',
+    formError: 'Something failed. Email me directly instead.',
+    formOr: 'or reach me directly',
+    skipToContent: 'Skip to content',
+    consentText: 'This site uses Google Analytics cookies to understand visits. OK with that?',
+    consentAccept: 'Accept',
+    consentDecline: 'Decline',
     footer: '',
     aria: { menu: 'Menu', closeMenu: 'Close menu', toggleLang: 'Toggle language', toggleTheme: 'Toggle light mode', backTop: 'Back to top', hero: 'Rafael Januário — Junior Software Developer', about: 'About Rafael Januário', stack: 'Tech Stack of Rafael Januário', projects: 'Projects by Rafael Januário', experience: 'Experience and Education of Rafael Januário', contact: 'Contact Rafael Januário' },
     tagNames: {},
@@ -100,6 +108,14 @@ export const translations = {
     formEmail: 'O teu email',
     formMessage: 'A tua mensagem',
     formSend: 'Enviar mensagem',
+    formSending: 'A enviar…',
+    formSent: 'Mensagem enviada — obrigado! Respondo por email.',
+    formError: 'Algo falhou. Envia-me email diretamente.',
+    formOr: 'ou fala comigo diretamente',
+    skipToContent: 'Saltar para o conteúdo',
+    consentText: 'Este site usa cookies do Google Analytics para perceber as visitas. Pode ser?',
+    consentAccept: 'Aceitar',
+    consentDecline: 'Recusar',
     footer: '',
     aria: { menu: 'Menu', closeMenu: 'Fechar menu', toggleLang: 'Alternar idioma', toggleTheme: 'Alternar modo claro', backTop: 'Voltar ao topo', hero: 'Rafael Januário — Programador de Software Júnior', about: 'Sobre Rafael Januário', stack: 'Stack Técnica de Rafael Januário', projects: 'Projetos de Rafael Januário', experience: 'Experiência e Formação de Rafael Januário', contact: 'Contacto de Rafael Januário' },
     tagNames: { Testing: 'Testes', Algorithms: 'Algoritmos', Networks: 'Redes', Systems: 'Sistemas', 'Design Patterns': 'Padrões de Desenho' },
@@ -107,14 +123,23 @@ export const translations = {
   },
 }
 
-export function PreferencesProvider({ children }) {
-  const [lang, setLang] = useState('en')
+export function PreferencesProvider({ children, initialLang }) {
+  const [lang, setLangState] = useState(() => {
+    if (initialLang === 'pt' || initialLang === 'en') return initialLang
+    if (typeof window !== 'undefined' && window.location.pathname.startsWith('/pt')) return 'pt'
+    return 'en'
+  })
+  const setLang = (next) => {
+    setLangState(next)
+    if (typeof window !== 'undefined') {
+      const base = next === 'pt' ? '/pt/' : '/'
+      window.history.replaceState(null, '', base + window.location.hash)
+    }
+  }
   const [theme, setTheme] = useState(() => (typeof document !== 'undefined' && document.documentElement.dataset.theme === 'light' ? 'light' : 'dark'))
 
   useEffect(() => {
-    const savedLang = localStorage.getItem('site-lang')
     const savedTheme = localStorage.getItem('site-theme')
-    if (savedLang === 'pt' || savedLang === 'en') setLang(savedLang)
     if (savedTheme === 'light' || savedTheme === 'dark') setTheme(savedTheme)
   }, [])
 

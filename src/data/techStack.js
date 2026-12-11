@@ -1,15 +1,4 @@
-import { FaJava, FaNetworkWired, FaObjectGroup, FaCode, FaServer, FaSitemap, FaAws, FaMicrosoft, FaLaptopCode, FaLeaf } from 'react-icons/fa'
-import {
-  SiSpringboot, SiJavascript, SiPhp,
-  SiHtml5, SiCss, SiReact, SiNodedotjs,
-  SiPostgresql, SiMysql, SiMongodb,
-  SiDocker, SiGit, SiGithubactions, SiAndroid,
-  SiApachemaven, SiGradle, SiGithub, SiDiscorddotjs, SiVite, SiCircleci,
-  SiJira, SiSqlite, SiPostman, SiSwagger, SiTailwindcss,
-  SiKotlin, SiSwift, SiAndroidstudio, SiXcode, SiApple, SiCodeigniter,
-  SiTypescript, SiLaravel, SiLinux, SiComposer, SiIntellijidea,
-} from 'react-icons/si'
-
+import { FaAws, FaCode, FaJava, FaLaptopCode, FaLeaf, FaMicrosoft, FaNetworkWired, FaObjectGroup, FaServer, FaSitemap, SiAndroid, SiAndroidstudio, SiApachemaven, SiApple, SiCircleci, SiCodeigniter, SiComposer, SiCss, SiDiscorddotjs, SiDocker, SiGit, SiGithub, SiGithubactions, SiGradle, SiHtml5, SiIntellijidea, SiJavascript, SiJira, SiKotlin, SiLaravel, SiLinux, SiMongodb, SiMysql, SiNodedotjs, SiPhp, SiPostgresql, SiPostman, SiReact, SiSpringboot, SiSqlite, SiSwagger, SiSwift, SiTailwindcss, SiTypescript, SiVite, SiXcode } from './icons.jsx'
 export const ICONS = {
   'Java':             { Icon: FaJava,          color: '#f89820' },
   'Spring Boot':      { Icon: SiSpringboot,    color: '#6db33f' },

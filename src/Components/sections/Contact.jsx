@@ -1,9 +1,28 @@
+import { useState } from 'react'
 import '../../styles/Contact.css'
 import SiteFooter from '../ui/SiteFooter'
 import { usePreferences } from '../../preferences.jsx'
 
 function Contact() {
     const { t } = usePreferences()
+    const [state, setState] = useState('idle')
+    const submit = async (e) => {
+        e.preventDefault()
+        setState('sending')
+        const data = Object.fromEntries(new FormData(e.target).entries())
+        try {
+            const res = await fetch('https://formsubmit.co/ajax/rafaeljanuario032@gmail.com', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                body: JSON.stringify({ ...data, _subject: 'Mensagem do rafaelj13.pt' }),
+            })
+            if (!res.ok) throw new Error('send failed')
+            setState('sent')
+            e.target.reset()
+        } catch {
+            setState('error')
+        }
+    }
     const links = [
         {
             label: "rafaeljanuario032@gmail.com",
@@ -57,6 +76,28 @@ function Contact() {
                         <h2 className="contact-title">{t.contactTitle}</h2>
                         <p className="contact-sub">{t.contactText}</p>
                     </div>
+
+                    <form className="contact-form" onSubmit={submit}>
+                        <label className="contact-field">
+                            <span>{t.formName}</span>
+                            <input name="name" type="text" required autoComplete="name" />
+                        </label>
+                        <label className="contact-field">
+                            <span>{t.formEmail}</span>
+                            <input name="email" type="email" required autoComplete="email" />
+                        </label>
+                        <label className="contact-field">
+                            <span>{t.formMessage}</span>
+                            <textarea name="message" rows="4" required />
+                        </label>
+                        <input type="text" name="_honey" className="contact-honey" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+                        <button type="submit" className="contact-send" disabled={state === 'sending'}>
+                            {state === 'sending' ? t.formSending : t.formSend}
+                        </button>
+                        {state === 'sent' && <p className="contact-status ok" role="status">{t.formSent}</p>}
+                        {state === 'error' && <p className="contact-status err" role="alert">{t.formError}</p>}
+                        <p className="contact-or">{t.formOr}</p>
+                    </form>
 
                     <div className="contact-links">
                         {links.map((l) => (
