@@ -233,8 +233,11 @@
 }
 
 .exp-logo--small {
-    height: 14px;
-    width: 14px;
+    height: 13px;
+    width: auto;
+    max-width: 20px;
+    border-radius: 0;
+    overflow: visible;
 }
 
 .exp-desc {
