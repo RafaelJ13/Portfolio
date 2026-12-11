@@ -155,7 +155,7 @@
 .exp-entry:first-child .exp-dot--current {
     width: 15px;
     height: 15px;
-    border: 2.5px solid #ffffff;
+    border: 2.5px solid #38bdf8;
     background: #38bdf8;
     margin-top: calc(0.5rem + 16px * 1.35 + 0.25rem - 7.5px);
     animation: exp-dot-pulse-strong 1.6s ease-out infinite;
@@ -230,6 +230,11 @@
     /* solid single-color rendering */
     filter: brightness(0) invert(1);
     opacity: 0.85;
+}
+
+.exp-logo--small {
+    height: 14px;
+    width: 14px;
 }
 
 .exp-desc {

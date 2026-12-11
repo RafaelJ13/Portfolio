@@ -15,7 +15,7 @@ const categories = [
     },
     {
         label: 'Mobile',
-        techs: ['Android SDK', 'Jetpack Compose', 'Android Studio', 'iOS', 'SwiftUI', 'Xcode'],
+        techs: ['Android SDK', 'Android Studio', 'iOS', 'SwiftUI', 'Xcode'],
     },
     {
         label: 'Databases',

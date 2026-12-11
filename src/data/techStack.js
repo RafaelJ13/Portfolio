@@ -6,7 +6,7 @@ import {
   SiDocker, SiGit, SiGithubactions, SiAndroid,
   SiApachemaven, SiGradle, SiGithub, SiDiscorddotjs, SiVite, SiCircleci,
   SiJira, SiSqlite, SiPostman, SiSwagger, SiTailwindcss,
-  SiKotlin, SiSwift, SiJetpackcompose, SiAndroidstudio, SiXcode, SiApple, SiCodeigniter,
+  SiKotlin, SiSwift, SiAndroidstudio, SiXcode, SiApple, SiCodeigniter,
   SiTypescript, SiLaravel, SiLinux, SiComposer, SiIntellijidea,
 } from 'react-icons/si'
 
@@ -31,7 +31,6 @@ export const ICONS = {
   'Android SDK':      { Icon: SiAndroid,       color: '#3ddc84' },
   'Kotlin':           { Icon: SiKotlin,        color: '#7f52ff' },
   'Swift':            { Icon: SiSwift,         color: '#f05138' },
-  'Jetpack Compose':  { Icon: SiJetpackcompose, color: '#4285f4' },
   'Android Studio':   { Icon: SiAndroidstudio, color: '#3ddc84' },
   'Xcode':            { Icon: SiXcode,         color: '#147efb' },
   'iOS':              { Icon: SiApple,         color: '#ffffff' },
@@ -97,7 +96,6 @@ const extraTags = [
   { name: 'SQL',             tone: 'border-indigo-300/10',  hoverTone: 'hover:border-indigo-300/20 hover:bg-indigo-400/10',   cardHoverTone: 'group-hover/card:border-indigo-300/20 group-hover/card:bg-indigo-400/10' },
   { name: 'Agile',           tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
   { name: 'Android SDK',     tone: 'border-green-300/10',   hoverTone: 'hover:border-green-300/20 hover:bg-green-400/10',     cardHoverTone: 'group-hover/card:border-green-300/20 group-hover/card:bg-green-400/10' },
-  { name: 'Jetpack Compose', tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
   { name: 'Android Studio',  tone: 'border-green-300/10',   hoverTone: 'hover:border-green-300/20 hover:bg-green-400/10',     cardHoverTone: 'group-hover/card:border-green-300/20 group-hover/card:bg-green-400/10' },
   { name: 'iOS',             tone: 'border-slate-300/10',   hoverTone: 'hover:border-slate-300/20 hover:bg-slate-400/10',     cardHoverTone: 'group-hover/card:border-slate-300/20 group-hover/card:bg-slate-400/10' },
   { name: 'SwiftUI',         tone: 'border-orange-300/10',  hoverTone: 'hover:border-orange-300/20 hover:bg-orange-400/10',   cardHoverTone: 'group-hover/card:border-orange-300/20 group-hover/card:bg-orange-400/10' },

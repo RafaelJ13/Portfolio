@@ -25,6 +25,7 @@ const entries = [
         period: "Feb 2026 — Jun 2026",
         role: "Intern — Software Developer",
         company: "Rcoders — Paga.pt",
+        logoSmall: true,
         logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACaCAYAAAB7T6C4AAADDElEQVR4nO3da27iMACFUWc0+99y5k/pAOWRS+K4ts9ZAELo602QSrys67oWfrVlWZbW7+FiEUyfWkUkmEGcFZBgBlQznj+1Xph21i81XlswA6sRjmAmcGQ0gpnEUWsjmMnsjUYwE9oTjWAm9Wk0gpnYJ9EIZnJpNIIhikYwlFK2RyMYIoLh25aVEQwRwXDj3coIhohg+OHVygiGiGCICIaHnl2WBENEMEQEw1OPLkuCISIYIoIhIhheur+P+dvqjSR+0+MuUqP9dr2LYHp2HfsI8bgknWj50vp97CGYBnqORjBEBNNIrysjmIZ6jEYwvHX97U4wRARDRDBEBNNYbze+giEiGCKCISIYIoIhIhgigiEiGCKCISIYIoIhIhgigiEiGCKCISIYIoIhIhgigiEiGCKCISIYIoIhIpjGensqlWCICIaIYIgIpqFe7l+uf/8tGCKCaaSXdbknmAZ6jaUUwZyu51hK8ej40/QeyoVgKhklkHtdBDPqh98j9zC8dP8MPsEQEQwRwRARDBHB8NSjh04LhohgiAiGh56dgSAYIoLhh1cnrAiGiGC48e78JsEQEQzftpwOJxgigqGUsv3sScEQHVQqmMmlp9oKhkgX/wTO8T49L9vCTGjP4eqCmcyeWEoRzFT2xlKKe5gpHBHKhWAGdmQoF4IZUI1QLgQziJqRXHPTO4CzYilFMISWHh6lceZf0LUePpsLlyQiZ8UtmBdaLdtvJpiBnLEygnnDytwSzGBqr4xgNrAy/wlmQDVXRjAb9bYytaIRTKC3aGoQzMBqrIxgQrOvjGAGd/TKCOYDM6+MYCZw5MoI5kOzroxgJnHUyghmh95W5ohoBENEMDvNtjKCOUBv0ewhmAntWRnBHGSWlRHMpD5dGcEcqLeV+SQawRARzMFGXxnBEBFMBSOvjGAq6S2arQRDKWX7ygimot5WZks0giEimMpGWxnBEBHMCUZaGcEQEcxJRlkZwfDUo2gEc6LeVuYRwZyst2juV0YwRATTQM8rIxgigmmk15URDJut67r+AxLR/SwDA3R6AAAAAElFTkSuQmCC",
         description: "Developed and maintained Paga.pt, a digital payments platform. Built responsive frontend features, implemented backend functionality in PHP including transactional email services, and designed CI/CD pipelines with GitHub Actions to automate deployment workflows.",
         tags: ["PHP", "JavaScript", "HTML", "CSS", "MySQL", "Git", "GitHub Actions", "CI/CD"],
@@ -58,7 +59,7 @@ function Experience() {
                             <div className="exp-content">
                                 <span className="exp-period-mobile">{e.period}</span>
                                 <h3 className="exp-role">{e.role}</h3>
-                                <span className="exp-company">{e.logo && <img src={e.logo} alt="" className="exp-logo" />}{e.company}</span>
+                                <span className="exp-company">{e.logo && <img src={e.logo} alt="" className={`exp-logo${e.logoSmall ? " exp-logo--small" : ""}`} />}{e.company}</span>
                                 <p className="exp-desc">{e.description}</p>
                                 {e.tags && (
                                     <div className="exp-tags">
