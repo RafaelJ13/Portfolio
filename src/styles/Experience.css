@@ -155,9 +155,16 @@
 .exp-entry:first-child .exp-dot--current {
     width: 13px;
     height: 13px;
-    border-color: #38bdf8;
-    background: #38bdf8;
+    border-color: #ffffff;
+    background: #ffffff;
     margin-top: calc(0.5rem + 16px * 1.35 + 0.25rem - 6.5px);
+    animation: exp-dot-pulse-white 1.8s ease-out infinite;
+}
+
+@keyframes exp-dot-pulse-white {
+    0%   { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.5); }
+    70%  { box-shadow: 0 0 0 9px rgba(255, 255, 255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
 }
 
 @keyframes exp-dot-pulse {
