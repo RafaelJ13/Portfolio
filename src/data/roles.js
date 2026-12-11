@@ -1,3 +1,3 @@
-const roles = ['Full-Stack Developer', 'Software Engineer', 'Backend Developer'];
+const roles = ['Junior Software Developer', 'Backend Developer', 'Mobile Developer'];
 
 export default roles;

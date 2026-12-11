@@ -36,7 +36,7 @@ function HeroSection() {
   const nextIndex = (index + 1) % roles.length;
 
   return (
-    <main id="hero" aria-label="Rafael Januário — Full-Stack Developer" className='min-h-screen relative z-10 flex items-center justify-center px-6 md:px-10 overflow-hidden'>
+    <main id="hero" aria-label="Rafael Januário — Junior Software Developer" className='min-h-screen relative z-10 flex items-center justify-center px-6 md:px-10 overflow-hidden'>
       <section className='mx-auto flex w-full max-w-5x1 flex-col items-center text-center'>
         <div className='inline-flex flex-col items-center'>
           <div className='mb-6 overflow-hidden whitespace-nowrap rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-center text-xs font-medium uppercase tracking-[0.24em] text-neutral-400 backdrop-blur'>
@@ -63,10 +63,7 @@ function HeroSection() {
           </h1>
 
           <p className='mt-5 max-w-2xl text-base leading-7 text-neutral-300 sm:text-lg md:text-xl'>
-            I build scalable web applications using <span className='font-semibold text-white'>Java</span>,{' '}
-            <span className='font-semibold text-white'>Spring Boot</span>,{' '}
-            <span className='font-semibold text-white'>React</span>, and{' '}
-            <span className='font-semibold text-white'>PostgreSQL</span>.
+            Junior software developer in Castelo Branco. I work on a production e-commerce platform in <span className='font-semibold text-white'>PHP</span>, build backends with <span className='font-semibold text-white'>Java/Spring Boot</span> and <span className='font-semibold text-white'>TypeScript</span>, and ship native apps in <span className='font-semibold text-white'>Kotlin</span> and <span className='font-semibold text-white'>Swift</span>.
           </p>
 
           <TechStack />

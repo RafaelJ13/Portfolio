@@ -1,17 +1,10 @@
-import useGitHubRepoCount from '../../hooks/useGithubRepoCount.js'
-import useGithubLanguageCount from '../../hooks/useGithubLanguageCount.js';
 import '../../styles/About.css'
 
 function About() {
-    const currYear = new Date().getFullYear();
-
-    const repoCount = useGitHubRepoCount("RafaelJ13");
-    const userlangs = useGithubLanguageCount("RafaelJ13");
-
     const stats = [
-        { num: (currYear-2024).toString()+"+", label: "Years coding" },
-        { num: repoCount.toString(),            label: "Projects built" },
-        { num: userlangs.toString(),            label: "Core technologies" },
+        { num: "2020", label: "Coding since" },
+        { num: "~500", label: "Users on first product" },
+        { num: "2", label: "Mobile platforms shipped" },
         { num: "PT",                            label: "Based in Portugal" },
     ];
 
@@ -24,8 +17,8 @@ function About() {
                 <h2 className="section-label mb-2">About</h2>
                 <div className="about-grid">
                     <div className="about-text">
-                        <h3 className="about-title">Full-Stack Developer</h3>
-                        <p>Junior Software Developer from Portugal with experience in full-stack web development and native mobile development for Android (Kotlin) and iOS (Swift). Recently interned at Rcoders on Paga.pt, building frontend features, PHP backend services, and CI/CD pipelines. Comfortable across the stack - from database design to deployment - with a strong focus on clean, maintainable code. Currently pursuing a BSc in Computer Engineering.</p>
+                        <h3 className="about-title">Junior Software Developer</h3>
+                        <p>I started programming in 2020, when a Discord support bot I built ended up serving a community of about 500 people. Since then I finished a CTeSP in information systems at IPCB, interned at Rcoders building Paga.pt (frontend features, PHP services and GitHub Actions pipelines), and now work as a junior developer on a production e-commerce platform: PHP backends, webhook integrations, product feeds and native Android/iOS work. I am finishing a BSc in Computer Engineering at ESTCB in parallel.</p>
                     </div>
 
                     <div className="about-stats">

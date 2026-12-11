@@ -7,7 +7,7 @@ const tagStyle = (name) => TAG_COLORS[name] ?? DEFAULT_TAG
 const projects = [
     {
         name: "Shortify",
-        description: "URL shortener REST API built with Spring Boot. Exposes endpoints to create and resolve short links, backed by a relational database ",
+        description: "Spring Boot REST API that creates and resolves short links over a relational database. Built to practise layered architecture, validation and error handling in Java.",
         tags: ["Java", "Spring Boot", "REST API", "Maven"],
         url: "https://github.com/RafaelJ13/Shortify",
         thumb: "thumb-shortify",
@@ -21,7 +21,7 @@ const projects = [
     },
     {
         name: "GitHub Migrator",
-        description: "CLI tool that automates migrating repositories between GitHub accounts. Uses the GitHub API to clone, recreate, and push repos — supporting both public and private visibility.",
+        description: "Java CLI that migrates repositories between GitHub accounts through the GitHub API: clone, recreate and push, for public and private repos. Written when I needed to move my own projects without doing it by hand.",
         tags: ["Java", "Maven", "GitHub API"],
         url: "https://github.com/RafaelJ13/github-migrator",
         thumb: "thumb-migrator",
@@ -36,7 +36,7 @@ const projects = [
     },
     {
         name: "Pro Galaxy Bot",
-        description: "Discord bot with a full ticket support system. Users can open private text and voice channels for support; admins close and clean them up. Data persisted in MongoDB via Mongoose.",
+        description: "Discord support-ticket bot used by a community of about 500 members in 2020-2021, my first product with real users. Private text/voice ticket channels, admin close-and-cleanup flow, state in MongoDB.",
         tags: ["Node.js", "Discord.js", "MongoDB"],
         url: "https://github.com/RafaelJ13/pro-galaxy-bot",
         thumb: "thumb-galaxy",
@@ -110,7 +110,7 @@ function Projects() {
                         </div>
                         <div className="project-body">
                             <h3 className="project-name">Nivora</h3>
-                            <p className="project-desc">Personal finance web app — accounts, transactions and balances with money stored as integer cents and ownership-scoped data access. Currently hardening after a full security and correctness audit.</p>
+                            <p className="project-desc">Personal finance app where money is stored as integer cents (never floats) and every query is scoped to the owner. A full audit found balance-calculation and mass-assignment issues; I am fixing them one by one as a study project.</p>
                             <div className="project-tags">
                                 {["PHP", "CodeIgniter", "MySQL"].map((t) => {
                                     const entry = ICONS[t]
