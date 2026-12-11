@@ -7,19 +7,23 @@ const tagStyle = (name) => TAG_COLORS[name] ?? DEFAULT_TAG
 const categories = [
     {
         label: 'Languages',
-        techs: ['Java', 'JavaScript', 'PHP', 'HTML', 'CSS'],
+        techs: ['Java', 'JavaScript', 'TypeScript', 'PHP', 'Kotlin', 'Swift', 'HTML', 'CSS'],
     },
     {
         label: 'Frameworks & Libraries',
-        techs: ['Spring Boot', 'React', 'Node.js', 'Tailwind CSS', 'Discord.js', 'Android SDK'],
+        techs: ['Spring Boot', 'React', 'Node.js', 'Laravel', 'CodeIgniter', 'Twig', 'Tailwind CSS', 'Discord.js'],
+    },
+    {
+        label: 'Mobile',
+        techs: ['Android SDK', 'Jetpack Compose', 'Android Studio', 'iOS', 'SwiftUI', 'Xcode'],
     },
     {
         label: 'Databases',
-        techs: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQL'],
+        techs: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQL Server', 'SQL'],
     },
     {
         label: 'Tools & DevOps',
-        techs: ['Docker', 'Git', 'GitHub Actions', 'Maven', 'Gradle', 'Vite', 'CI/CD', 'Swagger', 'GitHub API'],
+        techs: ['Docker', 'Git', 'GitHub Actions', 'Maven', 'Gradle', 'Composer', 'Vite', 'CI/CD', 'Swagger', 'GitHub API', 'Webhooks', 'AWS', 'Linux', 'IntelliJ IDEA', 'VS Code'],
     },
     {
         label: 'Concepts & Practices',
@@ -33,7 +37,7 @@ function TechStackSection() {
             <div className="section-bg-blob techstack-blob-violet" />
             <div className="section-bg-blob techstack-blob-cyan" />
             <div className="max-w-4xl w-full mx-auto px-6 md:px-10 relative" style={{ zIndex: 3 }}>
-                <h2 className="section-label mb-8">Tech Stack</h2>
+                <h2 className="section-label mb-8 text-center">Tech Stack</h2>
                 <div className="techstack-categories">
                     {categories.map((cat) => (
                         <div key={cat.label}>
