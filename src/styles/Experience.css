@@ -81,8 +81,8 @@
     width: 1px;
     background: repeating-linear-gradient(
         to bottom,
-        #383838 0px,
-        #383838 5px,
+        #555555 0px,
+        #555555 5px,
         transparent 5px,
         transparent 10px
     );
@@ -108,8 +108,8 @@
     width: 1px;
     background: repeating-linear-gradient(
         to bottom,
-        #383838 0px,
-        #383838 5px,
+        #555555 0px,
+        #555555 5px,
         transparent 5px,
         transparent 10px
     );
@@ -132,14 +132,13 @@
     flex-shrink: 0;
 }
 
-/* Current / most-recent entry — bigger, white border */
+/* Current / most-recent entry */
 .exp-entry:first-child .exp-dot {
-    width: 13px;
-    height: 13px;
+    width: 11px;
+    height: 11px;
     border: 2px solid #d0d0d0;
     background: #1a1a1a;
-    margin-top: calc(0.5rem + 16px * 1.35 + 0.25rem - 6.5px);
-    box-shadow: 0 0 8px rgba(255, 255, 255, 0.08);
+    margin-top: calc(0.5rem + 16px * 1.35 + 0.25rem - 5.5px);
 }
 
 /* Ongoing entries — pulsing blue dot */
@@ -153,11 +152,11 @@
 }
 
 .exp-entry:first-child .exp-dot--current {
-    width: 15px;
-    height: 15px;
-    border: 2.5px solid #38bdf8;
+    width: 13px;
+    height: 13px;
+    border: 2px solid #38bdf8;
     background: #38bdf8;
-    margin-top: calc(0.5rem + 16px * 1.35 + 0.25rem - 7.5px);
+    margin-top: calc(0.5rem + 16px * 1.35 + 0.25rem - 6.5px);
     animation: exp-dot-pulse-strong 1.6s ease-out infinite;
 }
 

@@ -41,8 +41,8 @@ function HeroSection() {
     <main id="hero" aria-label="Rafael Januário — Junior Software Developer" className='min-h-screen relative z-10 flex items-center justify-center px-6 md:px-10 overflow-hidden'>
       <section className='mx-auto flex w-full max-w-5x1 flex-col items-center text-center'>
         <div className='inline-flex flex-col items-center'>
-          <div className='mb-6 overflow-hidden whitespace-nowrap rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-center text-xs font-medium uppercase tracking-[0.24em] text-neutral-400 backdrop-blur'>
-            <div className='relative h-4 overflow-hidden w-[13rem]'>
+          <div className='mb-6 overflow-hidden whitespace-nowrap rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-center text-[10px] sm:text-xs font-medium uppercase tracking-[0.14em] sm:tracking-[0.24em] text-neutral-400 backdrop-blur'>
+            <div className='relative h-4 overflow-hidden w-[16.5rem] max-w-[80vw]'>
               <div
                 className={[
                   'flex flex-col',

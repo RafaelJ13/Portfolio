@@ -69,14 +69,14 @@ html[data-theme="light"] .navbar-mobile { background: rgba(246, 246, 244, 0.97);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 2rem;
-    height: 2rem;
+    min-width: 2.75rem;
+    height: 2.75rem;
     padding: 0 0.45rem;
     border-radius: 999px;
     border: 1px solid rgba(255, 255, 255, 0.16);
     background: rgba(255, 255, 255, 0.06);
-    color: inherit;
-    font-size: 0.7rem;
+    color: #f4f4f5;
+    font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.06em;
     cursor: pointer;
@@ -89,3 +89,19 @@ html[data-theme="light"] .navbar-toggle {
     color: #27272a;
 }
 html[data-theme="light"] .navbar-toggle:hover { background: rgba(0, 0, 0, 0.08); }
+
+/* Light mode: force every section background light */
+html[data-theme="light"] body,
+html[data-theme="light"] #root,
+html[data-theme="light"] section,
+html[data-theme="light"] .hero-outer,
+html[data-theme="light"] main { background-color: #f6f6f4 !important; }
+html[data-theme="light"] .navbar { background: rgba(246,246,244,0.94) !important; }
+html[data-theme="light"] .navbar-mobile { background: #f6f6f4 !important; }
+html[data-theme="light"] .navbar-mobile .navbar-link { color: #3f3f46; }
+html[data-theme="light"] .navbar-hamburger svg { stroke: #27272a; }
+html[data-theme="light"] .project-thumb { filter: saturate(0.85); }
+html[data-theme="light"] .exp-timeline::before { background: rgba(0,0,0,0.14) !important; }
+html[data-theme="light"] .exp-dot { background: #f6f6f4; border-color: rgba(0,0,0,0.3); }
+html[data-theme="light"] .exp-dot--current { background: #0284c7; border-color: #0284c7; }
+html[data-theme="light"] footer { color: #52525b !important; }

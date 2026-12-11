@@ -54,12 +54,12 @@ function Experience() {
                 <div className="exp-list">
                     {entries.map((e, i) => (
                         <div key={i} className="exp-entry">
-                            <span className="exp-period">{e.period.replace("Present", t.present)}</span>
+                            <span className="exp-period">{e.period.replace("Present", t.present).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, (m) => t.months[m] ?? m)}</span>
                             <div className="exp-timeline">
                                 <div className={`exp-dot${e.period.includes('Present') ? ' exp-dot--current' : ''}`} />
                             </div>
                             <div className="exp-content">
-                                <span className="exp-period-mobile">{e.period.replace("Present", t.present)}</span>
+                                <span className="exp-period-mobile">{e.period.replace("Present", t.present).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, (m) => t.months[m] ?? m)}</span>
                                 <h3 className="exp-role">{t.exp[e.roleKey]}</h3>
                                 <span className="exp-company">{e.logo && <img src={e.logo} alt="" width="20" height="20" loading="lazy" className={`exp-logo${e.logoSmall ? " exp-logo--small" : ""}`} />}{e.company}</span>
                                 <p className="exp-desc">{t.exp[e.descKey]}</p>

@@ -22,6 +22,8 @@ export const translations = {
     categories: { languages: 'Languages', frameworks: 'Frameworks & Libraries', mobile: 'Mobile', databases: 'Databases', tools: 'Tools & DevOps', concepts: 'Concepts & Practices' },
     projectsLabel: 'Projects',
     viewCode: 'View code',
+    seeAllProjects: 'See all projects on GitHub',
+    months: {},
     projectDesc: {
       nivora: 'Personal finance app where money is stored as integer cents (never floats) and every query is scoped to the owner. A full audit found balance-calculation and mass-assignment issues; I am fixing them one by one as a study project.',
       shortify: 'Spring Boot REST API that creates and resolves short links over a relational database. Built to practise layered architecture, validation and error handling in Java.',
@@ -68,6 +70,8 @@ export const translations = {
     categories: { languages: 'Linguagens', frameworks: 'Frameworks e Bibliotecas', mobile: 'Mobile', databases: 'Bases de Dados', tools: 'Ferramentas e DevOps', concepts: 'Conceitos e Práticas' },
     projectsLabel: 'Projetos',
     viewCode: 'Ver código',
+    seeAllProjects: 'Ver todos os projetos no GitHub',
+    months: { Jan: 'Jan', Feb: 'Fev', Mar: 'Mar', Apr: 'Abr', May: 'Mai', Jun: 'Jun', Jul: 'Jul', Aug: 'Ago', Sep: 'Set', Oct: 'Out', Nov: 'Nov', Dec: 'Dez' },
     projectDesc: {
       nivora: 'App de finanças pessoais onde o dinheiro é guardado em cêntimos inteiros (nunca floats) e cada consulta é limitada ao dono dos dados. Uma auditoria completa encontrou problemas de cálculo de saldos e mass assignment; estou a corrigi-los um a um como projeto de estudo.',
       shortify: 'API REST em Spring Boot que cria e resolve links curtos sobre uma base de dados relacional. Construída para praticar arquitetura em camadas, validação e tratamento de erros em Java.',

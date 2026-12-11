@@ -89,3 +89,6 @@
         padding: 12px 16px;
     }
 }
+@media (max-width: 640px) {
+    #contact { min-height: auto !important; padding: 5rem 0 2rem; }
+}

@@ -28,7 +28,7 @@ function BackToTop() {
             aria-label="Back to top"
             style={{
                 position: 'fixed',
-                bottom: '2rem',
+                bottom: '4.5rem',
                 right: '2rem',
                 zIndex: 200,
                 opacity: visible ? 1 : 0,
@@ -38,8 +38,8 @@ function BackToTop() {
                 background: 'rgba(255,255,255,0.04)',
                 border: '0.5px solid #2a2a2a',
                 borderRadius: '8px',
-                width: '36px',
-                height: '36px',
+                width: '44px',
+                height: '44px',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',

@@ -133,9 +133,9 @@ function Projects() {
                         href="https://github.com/RafaelJ13"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 text-sm text-neutral-400 hover:text-white transition-colors duration-200"
+                        className="inline-flex items-center gap-2 text-sm text-neutral-400 hover:text-white transition-colors duration-200 px-4 py-3"
                     >
-                        See all projects on GitHub
+                        {t.seeAllProjects}
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                             <line x1="5" y1="12" x2="19" y2="12"/>
                             <polyline points="12 5 19 12 12 19"/>
