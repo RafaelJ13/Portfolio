@@ -151,5 +151,5 @@
 }
 
 .navbar-logo { background: none; border: none; cursor: pointer; padding: 0; font-family: inherit; }
-.navbar-links .navbar-link.active { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
-.navbar-mobile .navbar-link.active { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.navbar-links .navbar-link.active { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; text-decoration-color: #38bdf8; }
+.navbar-mobile .navbar-link.active { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; text-decoration-color: #38bdf8; }

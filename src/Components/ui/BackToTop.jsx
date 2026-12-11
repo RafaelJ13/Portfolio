@@ -48,6 +48,7 @@ function BackToTop() {
                 justifyContent: 'center',
                 cursor: 'pointer',
                 backdropFilter: 'blur(8px)',
+                color: '#f4f4f5',
             }}
             onMouseEnter={e => {
                 e.currentTarget.style.background = 'rgba(255,255,255,0.08)'
