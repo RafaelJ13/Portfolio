@@ -97,9 +97,9 @@ function Projects() {
                         rel="noopener noreferrer"
                         aria-label="Nivora — Personal finance web app built with PHP and CodeIgniter 4. Money stored as integer cents, ownership-scoped data access, and an open security and correctness audit being worked through."
                     >
-                        <div className="project-thumb thumb-portfolio">
-                            <div className="thumb-portfolio-grid" />
-                            <div className="thumb-portfolio-fade" />
+                        <div className="project-thumb thumb-nivora">
+                            <div className="thumb-grid grid-nivora" />
+                            <div className="thumb-fade" />
                             <span className="project-thumb-icon">
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                                     <path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/>
