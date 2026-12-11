@@ -109,7 +109,7 @@ export const translations = {
 
 export function PreferencesProvider({ children }) {
   const [lang, setLang] = useState('en')
-  const [theme, setTheme] = useState('dark')
+  const [theme, setTheme] = useState(() => (typeof document !== 'undefined' && document.documentElement.dataset.theme === 'light' ? 'light' : 'dark'))
 
   useEffect(() => {
     const savedLang = localStorage.getItem('site-lang')

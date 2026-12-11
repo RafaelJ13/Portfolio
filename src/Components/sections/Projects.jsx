@@ -60,7 +60,7 @@ const projects = [
 ]
 
 function Projects() {
-    const { t, theme } = usePreferences()
+    const { t } = usePreferences()
     return (
         <section id="projects" aria-label={t.aria.projects} className="min-h-screen flex flex-col justify-center pt-16">
             <div className="section-bg-blob projects-blob-orange" />
@@ -80,7 +80,8 @@ function Projects() {
                         >
                             {p.shot ? (
                                 <div className={`project-thumb project-thumb--shot ${p.thumb}`}>
-                                    <img className="project-shot" src={theme === "light" && p.shotLight ? p.shotLight : p.shot} alt={p.shotAlt} loading="lazy" />
+                                    <picture className="project-shot shot-dark"><source type="image/webp" srcSet={p.shot.replace('.png', '.webp')} /><img src={p.shot} alt={p.shotAlt} width="840" height="340" loading="lazy" /></picture>
+                                    <picture className="project-shot shot-light"><source type="image/webp" srcSet={(p.shotLight || p.shot).replace('.png', '.webp')} /><img src={p.shotLight || p.shot} alt={p.shotAlt} width="840" height="340" loading="lazy" /></picture>
                                 </div>
                             ) : (
                             <div className={`project-thumb ${p.thumb}`}>
@@ -115,7 +116,8 @@ function Projects() {
                         aria-label="Nivora"
                     >
                         <div className="project-thumb project-thumb--shot thumb-nivora">
-                            <img className="project-shot" src={theme === "light" ? "/shots/nivora-light.png" : "/shots/nivora-dark.png"} alt="Nivora — dashboard financeiro com saldo e fluxo de caixa" loading="lazy" />
+                            <picture className="project-shot shot-dark"><source type="image/webp" srcSet="/shots/nivora-dark.webp" /><img src="/shots/nivora-dark.png" alt="Nivora — dashboard financeiro com saldo e fluxo de caixa" width="840" height="340" loading="lazy" /></picture>
+                            <picture className="project-shot shot-light"><source type="image/webp" srcSet="/shots/nivora-light.webp" /><img src="/shots/nivora-light.png" alt="Nivora — dashboard financeiro com saldo e fluxo de caixa" width="840" height="340" loading="lazy" /></picture>
                         </div>
                         <div className="project-body">
                             <h3 className="project-name">Nivora</h3>
