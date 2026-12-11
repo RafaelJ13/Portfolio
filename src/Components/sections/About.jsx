@@ -18,7 +18,7 @@ function About() {
                 <div className="about-grid">
                     <div className="about-text">
                         <h3 className="about-title">Junior Software Developer</h3>
-                        <p>I started programming in 2020, when a Discord support bot I built ended up serving a community of about 500 people. Since then I finished a CTeSP in information systems at IPCB, interned at Rcoders building Paga.pt (frontend features, PHP services and GitHub Actions pipelines), and now work as a junior developer on a production e-commerce platform: PHP backends, webhook integrations, product feeds and native Android/iOS work. I am finishing a BSc in Computer Engineering at ESTCB in parallel.</p>
+                        <p>I started programming in 2020, when a Discord support bot I built ended up serving a community of about 500 people. Since then I finished a CTeSP in information systems at IPCB, interned at Rcoders building Paga.pt (frontend features, PHP services and GitHub Actions pipelines), and now work as a junior developer at Shopkit, a Portuguese SaaS e-commerce platform used by thousands of online stores: PHP backends, webhook integrations, product feeds and the merchant mobile apps. I am finishing a BSc in Computer Engineering at ESTCB in parallel.</p>
                     </div>
 
                     <div className="about-stats">

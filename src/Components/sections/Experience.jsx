@@ -10,7 +10,7 @@ const entries = [
         role: "Junior Software Developer",
         company: "Shopkit",
         logo: "https://cdn-shopkit.com/assets/logo/shopkit-abbr-white-64x64.png",
-        description: "Day-to-day work on a live e-commerce platform: PHP backend features, webhook integrations with external systems, product-feed operations, and native Android (Kotlin) and iOS (Swift) contributions. Everything is tested on web and mobile before it reaches production.",
+        description: "Shopkit is a Portuguese SaaS platform that lets small and medium businesses create and run online stores, with local payments, shipping and invoicing built in. I work on the platform itself: PHP backend features, webhook integrations with external services, product-feed operations, and the merchant mobile apps for Android (Kotlin) and iOS (Swift), tested before every release.",
         tags: ["PHP", "JavaScript", "Kotlin", "Swift", "MySQL", "Git", "CI/CD"],
     },
     {
