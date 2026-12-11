@@ -2,7 +2,7 @@ function BackgroundGrid() {
     return (
             <div className="absolute inset-0">
                 <div
-                    className="absolute inset-0 opacity-50"
+                    className="bg-grid-lines absolute inset-0 opacity-50"
                     style={{
                         backgroundImage: `
                             linear-gradient(to right, rgba(255,255,255,0.15) 1px, transparent 1px),
@@ -19,7 +19,7 @@ function BackgroundGrid() {
                 />
 
                 {/* topo escuro esconde o "tecto" da grelha e cria profundidade 3D */}
-                <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/20 to-black/90"/>
+                <div className="bg-grid-fade absolute inset-0 bg-gradient-to-b from-black/70 via-black/20 to-black/90"/>
 
             </div>
     );
