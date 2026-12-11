@@ -62,7 +62,7 @@ function HeroSection() {
             Rafael J.
           </h1>
 
-          <p className='mt-5 max-w-2xl text-base leading-7 text-neutral-300 sm:text-lg md:text-xl'>
+          <p className='mt-4 max-w-xl text-sm leading-6 text-neutral-300 sm:text-base md:text-lg'>
             Junior software developer in Castelo Branco. I work on a production e-commerce platform in <span className='font-semibold text-white'>PHP</span>, build backends with <span className='font-semibold text-white'>Java/Spring Boot</span> and <span className='font-semibold text-white'>TypeScript</span>, and ship native apps in <span className='font-semibold text-white'>Kotlin</span> and <span className='font-semibold text-white'>Swift</span>.
           </p>
 
