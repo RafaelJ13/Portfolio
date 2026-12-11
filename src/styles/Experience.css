@@ -142,6 +142,34 @@
     box-shadow: 0 0 8px rgba(255, 255, 255, 0.08);
 }
 
+/* Ongoing entries — pulsing blue dot */
+.exp-dot--current {
+    width: 11px;
+    height: 11px;
+    border: 2px solid #38bdf8;
+    background: #38bdf8;
+    margin-top: calc(0.5rem + 16px * 1.35 + 0.25rem - 5.5px);
+    animation: exp-dot-pulse 1.8s ease-out infinite;
+}
+
+.exp-entry:first-child .exp-dot--current {
+    width: 13px;
+    height: 13px;
+    border-color: #38bdf8;
+    background: #38bdf8;
+    margin-top: calc(0.5rem + 16px * 1.35 + 0.25rem - 6.5px);
+}
+
+@keyframes exp-dot-pulse {
+    0%   { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.55); }
+    70%  { box-shadow: 0 0 0 9px rgba(56, 189, 248, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .exp-dot--current { animation: none; }
+}
+
 /* ── Period (left column) ── */
 
 .exp-period {

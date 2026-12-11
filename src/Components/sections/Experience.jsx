@@ -53,7 +53,7 @@ function Experience() {
                         <div key={i} className="exp-entry">
                             <span className="exp-period">{e.period}</span>
                             <div className="exp-timeline">
-                                <div className="exp-dot" />
+                                <div className={`exp-dot${e.period.includes('Present') ? ' exp-dot--current' : ''}`} />
                             </div>
                             <div className="exp-content">
                                 <span className="exp-period-mobile">{e.period}</span>
