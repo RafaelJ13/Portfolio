@@ -7,7 +7,7 @@ const tagStyle = (name) => TAG_COLORS[name] ?? DEFAULT_TAG
 const entries = [
     {
         period: "Aug 2026 — Present",
-        role: "Software Developer",
+        role: "Junior Software Developer",
         company: "Shopkit",
         logo: "https://cdn-shopkit.com/assets/logo/shopkit-abbr-white-64x64.png",
         description: "Building and maintaining a production e-commerce platform. Backend development in PHP, system integrations through webhooks, product-feed operations, and native mobile contributions for Android (Kotlin) and iOS (Swift), including pre-production testing across web and mobile.",
