@@ -10,8 +10,8 @@ const entries = [
         role: "Junior Software Developer",
         company: "Shopkit",
         logo: "https://cdn-shopkit.com/assets/logo/shopkit-abbr-white-64x64.png",
-        description: "Shopkit is a Portuguese SaaS platform that lets small and medium businesses create and run online stores, with local payments, shipping and invoicing built in. I work on the platform itself: PHP backend features, webhook integrations with external services, product-feed operations, and the merchant mobile apps for Android (Kotlin) and iOS (Swift), tested before every release.",
-        tags: ["PHP", "JavaScript", "Kotlin", "Swift", "MySQL", "Git", "CI/CD"],
+        description: "Shopkit is a Portuguese SaaS platform that lets small and medium businesses create and run online stores, with local payments, shipping and invoicing built in. My work so far: a middleware connecting the platform to external invoicing software so merchants can issue invoices from their store, fixes and improvements to the Twig storefront templates, new features for the native merchant apps (Kotlin on Android, Swift on iOS), and testing across mobile, web, frontend and backend.",
+        tags: ["PHP", "Twig", "JavaScript", "Kotlin", "Swift", "APIs", "Testing", "Git"],
     },
     {
         period: "Sep 2026 — Present",
