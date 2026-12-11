@@ -4,7 +4,7 @@ import { usePreferences } from '../../preferences.jsx'
 function About() {
     const { t } = usePreferences()
     const stats = [
-        { num: "2020", label: t.stats[0] },
+        { num: "+5", label: t.stats[0] },
         { num: "~500", label: t.stats[1] },
         { num: "2", label: t.stats[2] },
         { num: "PT", label: t.stats[3] },
