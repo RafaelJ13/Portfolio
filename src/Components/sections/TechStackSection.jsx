@@ -33,11 +33,11 @@ const categories = [
 
 function TechStackSection() {
     return (
-        <section id="techstack" aria-label="Tech Stack of Rafael Januário" className="min-h-screen flex flex-col items-center pt-28 pb-20 md:pt-32 md:pb-24">
+        <section id="techstack" aria-label="Tech Stack of Rafael Januário" className="min-h-screen flex flex-col items-center justify-center py-20 md:py-24">
             <div className="section-bg-blob techstack-blob-violet" />
             <div className="section-bg-blob techstack-blob-cyan" />
             <div className="max-w-4xl w-full mx-auto px-6 md:px-10 relative" style={{ zIndex: 3 }}>
-                <h2 className="section-label mb-8 text-center">Tech Stack</h2>
+                <h2 className="section-label mb-8">Tech Stack</h2>
                 <div className="techstack-categories">
                     {categories.map((cat) => (
                         <div key={cat.label}>
