@@ -1,4 +1,4 @@
-import { FaJava, FaNetworkWired, FaObjectGroup, FaCode, FaServer, FaSitemap } from 'react-icons/fa'
+import { FaJava, FaNetworkWired, FaObjectGroup, FaCode, FaServer, FaSitemap, FaAws, FaMicrosoft, FaLaptopCode, FaLeaf } from 'react-icons/fa'
 import {
   SiSpringboot, SiJavascript, SiPhp,
   SiHtml5, SiCss, SiReact, SiNodedotjs,
@@ -7,6 +7,7 @@ import {
   SiApachemaven, SiGradle, SiGithub, SiDiscorddotjs, SiVite, SiCircleci,
   SiJira, SiSqlite, SiPostman, SiSwagger, SiTailwindcss,
   SiKotlin, SiSwift, SiJetpackcompose, SiAndroidstudio, SiXcode, SiApple, SiCodeigniter,
+  SiTypescript, SiLaravel, SiLinux, SiComposer, SiIntellijidea,
 } from 'react-icons/si'
 
 export const ICONS = {
@@ -36,6 +37,16 @@ export const ICONS = {
   'iOS':              { Icon: SiApple,         color: '#ffffff' },
   'SwiftUI':          { Icon: SiSwift,         color: '#f05138' },
   'CodeIgniter':      { Icon: SiCodeigniter,   color: '#ef4223' },
+  'TypeScript':       { Icon: SiTypescript,    color: '#3178c6' },
+  'Laravel':          { Icon: SiLaravel,       color: '#ff2d20' },
+  'Twig':             { Icon: FaLeaf,          color: '#8dc63f' },
+  'AWS':              { Icon: FaAws,           color: '#ff9900' },
+  'Linux':            { Icon: SiLinux,         color: '#fcc624' },
+  'Composer':         { Icon: SiComposer,      color: '#885630' },
+  'IntelliJ IDEA':    { Icon: SiIntellijidea,  color: '#fe2857' },
+  'VS Code':          { Icon: FaLaptopCode,    color: '#007acc' },
+  'SQL Server':       { Icon: FaMicrosoft,     color: '#cc292b' },
+  'Webhooks':         { Icon: FaNetworkWired,  color: '#38bdf8' },
   'Maven':            { Icon: SiApachemaven,   color: '#c71a36' },
   'GitHub API':       { Icon: SiGithub,        color: '#ffffff' },
   'Discord.js':       { Icon: SiDiscorddotjs,  color: '#5865f2' },
@@ -68,6 +79,8 @@ const techStack = [
   { name: 'GitHub Actions', tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
   { name: 'Kotlin',         tone: 'border-violet-300/10',  hoverTone: 'hover:border-violet-300/20 hover:bg-violet-400/10',   cardHoverTone: 'group-hover/card:border-violet-300/20 group-hover/card:bg-violet-400/10' },
   { name: 'Swift',          tone: 'border-orange-300/10',  hoverTone: 'hover:border-orange-300/20 hover:bg-orange-400/10',   cardHoverTone: 'group-hover/card:border-orange-300/20 group-hover/card:bg-orange-400/10' },
+  { name: 'TypeScript',     tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
+  { name: 'Laravel',        tone: 'border-red-300/10',     hoverTone: 'hover:border-red-300/20 hover:bg-red-400/10',         cardHoverTone: 'group-hover/card:border-red-300/20 group-hover/card:bg-red-400/10' },
 ]
 
 const extraTags = [
@@ -90,6 +103,14 @@ const extraTags = [
   { name: 'SwiftUI',         tone: 'border-orange-300/10',  hoverTone: 'hover:border-orange-300/20 hover:bg-orange-400/10',   cardHoverTone: 'group-hover/card:border-orange-300/20 group-hover/card:bg-orange-400/10' },
   { name: 'Xcode',           tone: 'border-sky-300/10',     hoverTone: 'hover:border-sky-300/20 hover:bg-sky-400/10',         cardHoverTone: 'group-hover/card:border-sky-300/20 group-hover/card:bg-sky-400/10' },
   { name: 'CodeIgniter',     tone: 'border-red-300/10',     hoverTone: 'hover:border-red-300/20 hover:bg-red-400/10',         cardHoverTone: 'group-hover/card:border-red-300/20 group-hover/card:bg-red-400/10' },
+  { name: 'Twig',            tone: 'border-lime-300/10',    hoverTone: 'hover:border-lime-300/20 hover:bg-lime-400/10',       cardHoverTone: 'group-hover/card:border-lime-300/20 group-hover/card:bg-lime-400/10' },
+  { name: 'AWS',             tone: 'border-amber-300/10',   hoverTone: 'hover:border-amber-300/20 hover:bg-amber-400/10',     cardHoverTone: 'group-hover/card:border-amber-300/20 group-hover/card:bg-amber-400/10' },
+  { name: 'Linux',           tone: 'border-yellow-300/10',  hoverTone: 'hover:border-yellow-300/20 hover:bg-yellow-400/10',   cardHoverTone: 'group-hover/card:border-yellow-300/20 group-hover/card:bg-yellow-400/10' },
+  { name: 'SQL Server',      tone: 'border-red-300/10',     hoverTone: 'hover:border-red-300/20 hover:bg-red-400/10',         cardHoverTone: 'group-hover/card:border-red-300/20 group-hover/card:bg-red-400/10' },
+  { name: 'Composer',        tone: 'border-amber-300/10',   hoverTone: 'hover:border-amber-300/20 hover:bg-amber-400/10',     cardHoverTone: 'group-hover/card:border-amber-300/20 group-hover/card:bg-amber-400/10' },
+  { name: 'Webhooks',        tone: 'border-sky-300/10',     hoverTone: 'hover:border-sky-300/20 hover:bg-sky-400/10',         cardHoverTone: 'group-hover/card:border-sky-300/20 group-hover/card:bg-sky-400/10' },
+  { name: 'IntelliJ IDEA',   tone: 'border-rose-300/10',    hoverTone: 'hover:border-rose-300/20 hover:bg-rose-400/10',       cardHoverTone: 'group-hover/card:border-rose-300/20 group-hover/card:bg-rose-400/10' },
+  { name: 'VS Code',         tone: 'border-blue-300/10',    hoverTone: 'hover:border-blue-300/20 hover:bg-blue-400/10',       cardHoverTone: 'group-hover/card:border-blue-300/20 group-hover/card:bg-blue-400/10' },
   { name: 'OOP',             tone: 'border-violet-300/10',  hoverTone: 'hover:border-violet-300/20 hover:bg-violet-400/10',   cardHoverTone: 'group-hover/card:border-violet-300/20 group-hover/card:bg-violet-400/10' },
   { name: 'Algorithms',      tone: 'border-amber-300/10',   hoverTone: 'hover:border-amber-300/20 hover:bg-amber-400/10',     cardHoverTone: 'group-hover/card:border-amber-300/20 group-hover/card:bg-amber-400/10' },
   { name: 'Networks',        tone: 'border-sky-300/10',     hoverTone: 'hover:border-sky-300/20 hover:bg-sky-400/10',         cardHoverTone: 'group-hover/card:border-sky-300/20 group-hover/card:bg-sky-400/10' },
