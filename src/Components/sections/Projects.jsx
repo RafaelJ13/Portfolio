@@ -12,6 +12,9 @@ const projects = [
         tags: ["Java", "Spring Boot", "REST API", "Maven"],
         url: "https://github.com/RafaelJ13/Shortify",
         thumb: "thumb-shortify",
+        shot: "/shots/shortify-dark.png",
+        shotLight: "/shots/shortify-light.png",
+        shotAlt: "Shortify API — Swagger UI a encurtar um URL",
         gridClass: "grid-shortify",
         icon: (
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f97316" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -26,6 +29,9 @@ const projects = [
         tags: ["Java", "Maven", "GitHub API"],
         url: "https://github.com/RafaelJ13/github-migrator",
         thumb: "thumb-migrator",
+        shot: "/shots/migrator-dark.png",
+        shotLight: "/shots/migrator-light.png",
+        shotAlt: "GitHub Migrator — terminal a migrar repositórios entre contas",
         gridClass: "grid-migrator",
         icon: (
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -41,6 +47,9 @@ const projects = [
         tags: ["Node.js", "Discord.js", "MongoDB"],
         url: "https://github.com/RafaelJ13/pro-galaxy-bot",
         thumb: "thumb-galaxy",
+        shot: "/shots/galaxy-dark.png",
+        shotLight: "/shots/galaxy-light.png",
+        shotAlt: "Pro Galaxy Bot — ticket de suporte privado no Discord",
         gridClass: "grid-galaxy",
         icon: (
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -51,7 +60,7 @@ const projects = [
 ]
 
 function Projects() {
-    const { t } = usePreferences()
+    const { t, theme } = usePreferences()
     return (
         <section id="projects" aria-label={t.aria.projects} className="min-h-screen flex flex-col justify-center pt-16">
             <div className="section-bg-blob projects-blob-orange" />
@@ -69,11 +78,17 @@ function Projects() {
                             rel="noopener noreferrer"
                             aria-label={p.name}
                         >
+                            {p.shot ? (
+                                <div className={`project-thumb project-thumb--shot ${p.thumb}`}>
+                                    <img className="project-shot" src={theme === "light" && p.shotLight ? p.shotLight : p.shot} alt={p.shotAlt} loading="lazy" />
+                                </div>
+                            ) : (
                             <div className={`project-thumb ${p.thumb}`}>
                                 <div className={`thumb-grid ${p.gridClass}`} />
                                 <div className="thumb-fade" />
                                 <span className="project-thumb-icon">{p.icon}</span>
                             </div>
+                            )}
                             <div className="project-body">
                                 <h3 className="project-name">{p.name}</h3>
                                 <p className="project-desc">{t.projectDesc[p.descKey]}</p>
@@ -99,16 +114,8 @@ function Projects() {
                         rel="noopener noreferrer"
                         aria-label="Nivora"
                     >
-                        <div className="project-thumb thumb-nivora">
-                            <div className="thumb-grid grid-nivora" />
-                            <div className="thumb-fade" />
-                            <span className="project-thumb-icon">
-                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/>
-                                    <path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/>
-                                    <path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/>
-                                </svg>
-                            </span>
+                        <div className="project-thumb project-thumb--shot thumb-nivora">
+                            <img className="project-shot" src={theme === "light" ? "/shots/nivora-light.png" : "/shots/nivora-dark.png"} alt="Nivora — dashboard financeiro com saldo e fluxo de caixa" loading="lazy" />
                         </div>
                         <div className="project-body">
                             <h3 className="project-name">Nivora</h3>
