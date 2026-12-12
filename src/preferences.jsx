@@ -57,6 +57,10 @@ export const translations = {
     consentText: 'This site uses Google Analytics cookies to understand visits. OK with that?',
     consentAccept: 'Accept',
     consentDecline: 'Decline',
+    caseStudy: 'Case study',
+    backToProjects: 'Back to projects',
+    viewOnGitHub: 'View on GitHub',
+    nextProject: 'Next project',
     footer: '',
     aria: { menu: 'Menu', closeMenu: 'Close menu', toggleLang: 'Toggle language', toggleTheme: 'Toggle light mode', backTop: 'Back to top', hero: 'Rafael Januário — Junior Software Developer', about: 'About Rafael Januário', stack: 'Tech Stack of Rafael Januário', projects: 'Projects by Rafael Januário', experience: 'Experience and Education of Rafael Januário', contact: 'Contact Rafael Januário' },
     tagNames: {},
@@ -116,6 +120,10 @@ export const translations = {
     consentText: 'Este site usa cookies do Google Analytics para perceber as visitas. Pode ser?',
     consentAccept: 'Aceitar',
     consentDecline: 'Recusar',
+    caseStudy: 'Case study',
+    backToProjects: 'Voltar aos projetos',
+    viewOnGitHub: 'Ver no GitHub',
+    nextProject: 'Projeto seguinte',
     footer: '',
     aria: { menu: 'Menu', closeMenu: 'Fechar menu', toggleLang: 'Alternar idioma', toggleTheme: 'Alternar modo claro', backTop: 'Voltar ao topo', hero: 'Rafael Januário — Programador de Software Júnior', about: 'Sobre Rafael Januário', stack: 'Stack Técnica de Rafael Januário', projects: 'Projetos de Rafael Januário', experience: 'Experiência e Formação de Rafael Januário', contact: 'Contacto de Rafael Januário' },
     tagNames: { Testing: 'Testes', Algorithms: 'Algoritmos', Networks: 'Redes', Systems: 'Sistemas', 'Design Patterns': 'Padrões de Desenho' },
@@ -132,7 +140,8 @@ export function PreferencesProvider({ children, initialLang }) {
   const setLang = (next) => {
     setLangState(next)
     if (typeof window !== 'undefined') {
-      const base = next === 'pt' ? '/pt/' : '/'
+      const path = window.location.pathname.replace(/^\/pt(?=\/|$)/, '') || '/'
+      const base = next === 'pt' ? '/pt' + (path === '/' ? '/' : path) : path
       window.history.replaceState(null, '', base + window.location.hash)
     }
   }

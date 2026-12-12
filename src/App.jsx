@@ -13,6 +13,8 @@ import BackToTop from './Components/ui/BackToTop';
 import { useAnalytics } from './hooks/useAnalytics';
 import ConsentBanner from './Components/ui/ConsentBanner';
 import { usePreferences } from './preferences.jsx';
+import { Routes, Route } from 'react-router-dom';
+import ProjectPage from './Components/sections/ProjectPage';
 
 const SECTIONS = ['hero', 'about', 'techstack', 'projects', 'experience', 'contact']
 
@@ -28,6 +30,10 @@ function App() {
             <a className="skip-link" href="#main-content">{t.skipToContent}</a>
             <Navbar/>
             <main id="main-content" tabIndex={-1}>
+            <Routes>
+            <Route path="/projects/:slug" element={<ProjectPage />} />
+            <Route path="/pt/projects/:slug" element={<ProjectPage />} />
+            <Route path="*" element={<>
             <div className="min-h-screen bg-black text-white relative overflow-hidden hero-outer">
                 { <CustomCursor
                     cursorEnabled={cursorEnabled}
@@ -48,6 +54,8 @@ function App() {
                 <Experience />
                 <Contact />
             </div>
+            </>} />
+            </Routes>
             </main>
             <ConsentBanner consent={consent} decide={decide} />
             <BackToTop />

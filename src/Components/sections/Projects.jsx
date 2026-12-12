@@ -8,6 +8,7 @@ const tagStyle = (name) => TAG_COLORS[name] ?? DEFAULT_TAG
 const projects = [
     {
         name: "Shortify",
+        slug: "shortify",
         descKey: "shortify",
         tags: ["Java", "Spring Boot", "REST API", "Maven"],
         url: "https://github.com/RafaelJ13/Shortify",
@@ -25,6 +26,7 @@ const projects = [
     },
     {
         name: "GitHub Migrator",
+        slug: "github-migrator",
         descKey: "migrator",
         tags: ["Java", "Maven", "GitHub API"],
         url: "https://github.com/RafaelJ13/github-migrator",
@@ -43,6 +45,7 @@ const projects = [
     },
     {
         name: "Pro Galaxy Bot",
+        slug: "pro-galaxy-bot",
         descKey: "galaxy",
         tags: ["Node.js", "Discord.js", "MongoDB"],
         url: "https://github.com/RafaelJ13/pro-galaxy-bot",
@@ -60,7 +63,8 @@ const projects = [
 ]
 
 function Projects() {
-    const { t } = usePreferences()
+    const { t, lang } = usePreferences()
+    const base = lang === 'pt' ? '/pt' : ''
     return (
         <section id="projects" aria-label={t.aria.projects} className="min-h-screen flex flex-col justify-center pt-16">
             <div className="section-bg-blob projects-blob-orange" />
@@ -73,9 +77,7 @@ function Projects() {
                         <a
                             key={i}
                             className="project-card group/card"
-                            href={p.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            href={`${base}/projects/${p.slug}`}
                             aria-label={p.name}
                         >
                             {p.shot ? (
@@ -110,9 +112,7 @@ function Projects() {
 
                     <a
                         className="project-card group/card"
-                        href="https://github.com/RafaelJ13/Nivora"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href={`${base}/projects/nivora`}
                         aria-label="Nivora"
                     >
                         <div className="project-thumb project-thumb--shot thumb-nivora">

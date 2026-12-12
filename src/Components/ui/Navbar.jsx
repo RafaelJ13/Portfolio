@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import '../../styles/Navbar.css'
 import { usePreferences } from '../../preferences.jsx'
+import { useNavigate, useLocation } from 'react-router-dom'
 
 const navLinks = [
     {
@@ -33,6 +34,9 @@ const SNAP_EASING = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) /
 
 function Navbar() {
     const { lang, setLang, theme, setTheme, t } = usePreferences()
+    const navigate = useNavigate()
+    const location = useLocation()
+    const onProjectPage = location.pathname.includes('/projects/')
     const [visible, setVisible] = useState(false)
     const [menuOpen, setMenuOpen] = useState(false)
     const [activeSection, setActiveSection] = useState('')
@@ -60,6 +64,15 @@ function Navbar() {
     }, [])
 
     const scrollTo = (id) => {
+        if (onProjectPage) {
+            navigate((lang === 'pt' ? '/pt/' : '/') + (id === 'hero' ? '' : `#${id}`))
+            setMenuOpen(false)
+            setTimeout(() => {
+                const el = document.getElementById(id)
+                if (el) window.scrollTo({ top: el.offsetTop, behavior: 'smooth' })
+            }, 120)
+            return
+        }
         const el = document.getElementById(id)
         if (!el) return
         if (window.__lenis) {
@@ -72,7 +85,7 @@ function Navbar() {
     }
 
     return (
-        <nav className={`navbar ${visible ? 'navbar-visible' : ''}`}>
+        <nav className={`navbar ${visible || onProjectPage ? 'navbar-visible' : ''}`}>
             <button className="navbar-logo" onClick={() => scrollTo('hero')} aria-label={t.aria.hero}>Rafael J.</button>
 
             <div className="navbar-links">
